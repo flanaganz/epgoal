@@ -3,26 +3,24 @@
 generate_stats_report.py — omfattende, selvstændig HTML5-statistikrapport for
 det danske backdrop-sideprojekt (danish_backdrops.py) + kanal-sundhed.
 
+NYT (2026-08-12): bruger nu de SAMMENLAGTE kanal-grupper fra
+channel_health.py ("groups", ikke "channels") og channel_priority.xlsx's
+"Gruppe-nøgle (intern)"-kolonne til filtrering. Se channel_health.py og
+export_channel_priority.py for baggrund om kanal-sammenlægning.
+
 Læser:
-    data/danish_artwork_cache.json          (alle TMDb-opslag)
-    data/danish_artwork_review.xlsx         (godkendelses-status)
-    data/manual_artwork_overrides.xlsx      (manuelle overrides, film/serier)
-    data/danish_backdrops_run_log.json      (fuld kørselshistorik)
-    data/channel_health.json                (kanal-for-kanal artwork-dækning,
-                                              genereret af channel_health.py -
-                                              inspireret af brugerens tidligere
-                                              GoldEPG-rapport, men RETTET til at
-                                              summere samme kanal på tværs af
-                                              alle kildefiler i stedet for at
-                                              vise den flere gange)
+    data/danish_artwork_cache.json
+    data/danish_artwork_review.xlsx
+    data/manual_artwork_overrides.xlsx
+    data/danish_backdrops_run_log.json
+    data/channel_health.json      (bruger "groups"-nøglen)
+    data/channel_priority.xlsx    (bruger "Gruppe-nøgle (intern)"-kolonnen)
 
 Skriver:
-    output/danish_backdrops_report.html     (ÉN fil, ingen eksterne CDN'er,
-                                              alle grafer indlejret SVG)
+    output/danish_backdrops_report.html
 
 BRUG
     python3 scripts/generate_stats_report.py
-    (kør EFTER enrich_epg.py, danish_backdrops.py og channel_health.py)
 """
 from __future__ import annotations
 
@@ -41,6 +39,7 @@ DANISH_ARTWORK_REVIEW_FILE = DATA_DIR / "danish_artwork_review.xlsx"
 MANUAL_ARTWORK_OVERRIDES_FILE = DATA_DIR / "manual_artwork_overrides.xlsx"
 DANISH_BACKDROPS_RUN_LOG_FILE = DATA_DIR / "danish_backdrops_run_log.json"
 CHANNEL_HEALTH_FILE = DATA_DIR / "channel_health.json"
+CHANNEL_PRIORITY_FILE = DATA_DIR / "channel_priority.xlsx"
 REPORT_FILE = OUTPUT_DIR / "danish_backdrops_report.html"
 
 MAX_HISTORY_ROWS = 20
@@ -141,6 +140,39 @@ def load_manual_overrides_summary(path: Path) -> list[dict]:
             "note": str(note_val).strip() if note_val else "",
         })
     return rows
+
+
+def load_channel_priority(path: Path) -> set[str] | None:
+    """Returnerer sæt af GRUPPE-nøgler markeret 'X', eller None hvis filen
+    ikke findes (= ingen filtrering, vis alle kanaler)."""
+    if not path.exists():
+        return None
+    try:
+        from openpyxl import load_workbook
+    except ImportError:
+        print("⚠️  openpyxl er ikke installeret - kan ikke læse kanal-prioritering.", file=sys.stderr)
+        return None
+
+    try:
+        wb = load_workbook(path, data_only=True)
+        ws = wb["Kanal-prioritering"] if "Kanal-prioritering" in wb.sheetnames else wb.active
+    except Exception:
+        return None
+
+    headers = [c.value for c in ws[1]]
+    try:
+        key_col = headers.index("Gruppe-nøgle (intern)")
+        follow_col = headers.index("Følg (X)")
+    except ValueError:
+        return None
+
+    followed: set[str] = set()
+    for row in ws.iter_rows(min_row=2):
+        key_val = row[key_col].value
+        follow_val = row[follow_col].value
+        if key_val and follow_val and str(follow_val).strip().upper() == "X":
+            followed.add(str(key_val).strip())
+    return followed
 
 
 def esc(s) -> str:
@@ -354,13 +386,15 @@ table.datatable td.num { text-align: right; font-variant-numeric: tabular-nums; 
 .badge.ok { background: rgba(34,197,94,0.15); color: #22c55e; }
 .mono { font-family: 'SF Mono', Consolas, monospace; font-size: 11.5px; color: #94a3b8; word-break: break-all; }
 .empty-state { color: #94a3b8; font-size: 13.5px; padding: 30px 0; text-align: center; }
+.info-note { font-size: 12px; color: #94a3b8; margin-bottom: 12px; padding: 8px 12px; background: rgba(56,189,248,0.08); border-left: 3px solid #38bdf8; border-radius: 4px; }
 footer { text-align: center; color: #64748b; font-size: 12px; margin-top: 36px; }
 a { color: #38bdf8; }
 """
 
 
 def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: dict,
-               manual_rows: list[dict], channel_health: dict | None) -> str:
+               manual_rows: list[dict], channel_health: dict | None,
+               channel_priority: set[str] | None) -> str:
     total_titles = len(cache)
     found = sum(1 for v in cache.values() if v.get("backdrop"))
     not_found = total_titles - found
@@ -375,6 +409,26 @@ def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: d
     last_run_str = time.strftime("%d/%m/%Y %H:%M", time.localtime(latest["timestamp"])) if latest else "—"
     generated_at = time.strftime("%d. %B %Y kl. %H:%M")
 
+    # --- Filtrér SAMMENLAGTE kanal-grupper efter prioriteringsliste ---
+    filtered_health = None
+    filter_active = channel_priority is not None
+    all_groups = (channel_health or {}).get("groups") or {}
+    n_raw_channels = len((channel_health or {}).get("channels") or {})
+    if all_groups:
+        if filter_active:
+            kept = {key: s for key, s in all_groups.items() if key in channel_priority}
+        else:
+            kept = all_groups
+        total_prog = sum(s["programmes"] for s in kept.values())
+        total_art = sum(s["with_artwork"] for s in kept.values())
+        overall_pct = (total_art / total_prog * 100) if total_prog else 0
+        filtered_health = {
+            "timestamp": channel_health.get("timestamp", time.time()),
+            "groups": kept,
+            "overall_artwork_pct": overall_pct,
+            "total_groups_before_filter": len(all_groups),
+        }
+
     cards = [
         ("Unikke titler i cache", f"{total_titles:,}", ""),
         ("Dansk backdrop fundet", f"{found:,}", "green"),
@@ -385,8 +439,9 @@ def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: d
         ("Manuel matchet (seneste)", f"{len(manual_matched_latest):,}", "pink"),
         ("Kørsler i historik", f"{len(run_log):,}", ""),
     ]
-    if channel_health:
-        cards.append(("Kanal-artwork-dækning", f"{channel_health.get('overall_artwork_pct', 0):.1f}%", "green"))
+    if filtered_health:
+        label = "Kanal-dækning (fulgte)" if filter_active else "Kanal-artwork-dækning"
+        cards.append((label, f"{filtered_health['overall_artwork_pct']:.1f}%", "green"))
     cards_html = "".join(
         f'<div class="card"><div class="label">{esc(l)}</div><div class="value {cls}">{v}</div></div>'
         for l, v, cls in cards
@@ -501,19 +556,21 @@ def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: d
         if notes_rows else '<div class="empty-state">Ingen noter endnu</div>'
     )
 
-    # --- NYT: Kanal-sundhed (inspireret af brugerens tidligere GoldEPG-rapport) ---
+    # --- Kanal-sundhed (nu på SAMMENLAGTE grupper + prioriterings-filter) ---
     channel_health_section = ""
-    if channel_health and channel_health.get("channels"):
-        channels = channel_health["channels"]
-        sorted_channels = sorted(channels.items(), key=lambda kv: kv[1]["programmes"], reverse=True)
+    if filtered_health and filtered_health["groups"]:
+        groups = filtered_health["groups"]
+        sorted_groups = sorted(groups.items(), key=lambda kv: kv[1]["programmes"], reverse=True)
 
         health_rows = ""
-        for cid, s in sorted_channels:
+        for key, s in sorted_groups:
             prog = s["programmes"]
             artwork_pct = (s["with_artwork"] / prog * 100) if prog else 0
             desc_pct = (s["with_desc"] / prog * 100) if prog else 0
+            n_members = len(s.get("member_channel_ids", []))
+            member_note = f" <span class='sub'>({n_members} kilder)</span>" if n_members > 1 else ""
             health_rows += (
-                f"<tr><td>{esc(s['display_name'])}</td><td class='num'>{prog:,}</td>"
+                f"<tr><td>{esc(s['display_name'])}{member_note}</td><td class='num'>{prog:,}</td>"
                 f"<td class='num'>{pct_badge(artwork_pct)}</td><td class='num'>{pct_badge(desc_pct)}</td></tr>"
             )
         health_table = (
@@ -522,13 +579,13 @@ def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: d
             f'</tr></thead><tbody>{health_rows}</tbody></table></div>'
         )
 
-        missing = [(cid, s, s["programmes"] - s["with_artwork"]) for cid, s in channels.items()]
+        missing = [(key, s, s["programmes"] - s["with_artwork"]) for key, s in groups.items()]
         missing = [m for m in missing if m[2] > 0]
         missing.sort(key=lambda m: m[2], reverse=True)
         missing = missing[:MAX_MISSING_CHANNELS]
 
         missing_rows = ""
-        for cid, s, missing_count in missing:
+        for key, s, missing_count in missing:
             prog = s["programmes"]
             pct = (s["with_artwork"] / prog * 100) if prog else 0
             missing_rows += (
@@ -539,20 +596,39 @@ def build_html(cache: dict, run_log: list, approved: int, flagged: int, notes: d
             f'<div class="table-scroll"><table class="datatable"><thead><tr>'
             f'<th>Kanal</th><th class="num">Manglende</th><th class="num">Total</th><th class="num">Dækning</th>'
             f'</tr></thead><tbody>{missing_rows}</tbody></table></div>'
-            if missing_rows else '<div class="empty-state">Alle kanaler har 100% artwork-dækning 🎉</div>'
+            if missing_rows else '<div class="empty-state">Alle fulgte kanaler har 100% artwork-dækning 🎉</div>'
         )
 
-        ch_snapshot_str = time.strftime("%d/%m/%Y %H:%M", time.localtime(channel_health["timestamp"]))
+        ch_snapshot_str = time.strftime("%d/%m/%Y %H:%M", time.localtime(filtered_health["timestamp"]))
+        dedup_note = (f'<div class="info-note">🔗 {n_raw_channels:,} rå kanal-ID-varianter er automatisk '
+                      f'sammenlagt til {filtered_health["total_groups_before_filter"]:,} fysiske kanaler '
+                      f'(fjerner HD/FHD/Denmark-dupletter).</div>') if n_raw_channels else ""
+        filter_note = ""
+        if filter_active:
+            n_total = filtered_health["total_groups_before_filter"]
+            n_kept = len(groups)
+            filter_note = (
+                f'<div class="info-note">📌 Viser kun kanaler markeret "Følg (X)" i channel_priority.xlsx: '
+                f'{n_kept:,} af {n_total:,} kanaler i alt.</div>'
+            )
         channel_health_section = f"""
-<div class="section-title">Kanal-sundhed <span style="text-transform:none;font-weight:400;color:#64748b;">(snapshot {ch_snapshot_str} · {len(channels):,} kanaler)</span></div>
+<div class="section-title">Kanal-sundhed <span style="text-transform:none;font-weight:400;color:#64748b;">(snapshot {ch_snapshot_str} · {len(groups):,} kanaler vist)</span></div>
+{dedup_note}
+{filter_note}
 <div class="panel">
-    <h2>Alle kanaler <span class="sub">sorteret efter flest programmer</span></h2>
+    <h2>Fulgte kanaler <span class="sub">sorteret efter flest programmer</span></h2>
     {health_table}
 </div>
 <div class="panel">
-    <h2>Top {MAX_MISSING_CHANNELS} kanaler med mest manglende artwork <span class="sub">absolut antal, ikke procent</span></h2>
+    <h2>Top {MAX_MISSING_CHANNELS} fulgte kanaler med mest manglende artwork <span class="sub">absolut antal, ikke procent</span></h2>
     {missing_table}
 </div>
+"""
+    elif all_groups and filter_active:
+        channel_health_section = f"""
+<div class="section-title">Kanal-sundhed</div>
+<div class="panel"><div class="empty-state">Ingen kanaler er markeret "Følg (X)" i channel_priority.xlsx endnu.
+Åbn filen og markér de kanaler, du vil følge.</div></div>
 """
     else:
         channel_health_section = f"""
@@ -651,12 +727,15 @@ def main() -> None:
     approved, flagged, notes = load_review_status(DANISH_ARTWORK_REVIEW_FILE)
     manual_rows = load_manual_overrides_summary(MANUAL_ARTWORK_OVERRIDES_FILE)
     channel_health = load_json(CHANNEL_HEALTH_FILE, None)
+    channel_priority = load_channel_priority(CHANNEL_PRIORITY_FILE)
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    html = build_html(cache, run_log, approved, flagged, notes, manual_rows, channel_health)
+    html = build_html(cache, run_log, approved, flagged, notes, manual_rows, channel_health, channel_priority)
     REPORT_FILE.write_text(html, encoding="utf-8")
 
     print("=== Fuld statistikrapport genereret ===")
+    if channel_priority is not None:
+        print(f"Kanal-prioritering aktiv: viser kun {len(channel_priority):,} kanaler markeret 'Følg (X)'.")
     print(f"Fil: {REPORT_FILE}")
     print(f"Åbn den i din browser (dobbeltklik filen, eller 'start {REPORT_FILE.name}' i PowerShell).")
 
