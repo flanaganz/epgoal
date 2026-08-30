@@ -77,8 +77,9 @@ def main() -> None:
     try:
         title_col = headers.index("Titel")
         image_col = headers.index("Vælg billede")
+        ignore_col = headers.index("Ignorer (X)")
     except ValueError:
-        sys.exit(f"❌ {REVIEW_FILE.name} har uventet kolonne-format - forventede 'Titel' og 'Vælg billede'.")
+        sys.exit(f"❌ {REVIEW_FILE.name} har uventet kolonne-format - forventede 'Titel', 'Vælg billede' og 'Ignorer (X)'.")
 
     overrides = load_json(SPORT_PROGRAM_OVERRIDES_FILE, {})
     if not isinstance(overrides, dict):
@@ -87,11 +88,16 @@ def main() -> None:
     updated = 0
     skipped_no_choice = 0
     unchanged = 0
+    skipped_ignored = 0
 
     for row in ws.iter_rows(min_row=2):
         title_val = row[title_col].value
         image_val = row[image_col].value
+        ignore_val = row[ignore_col].value
         if not title_val:
+            continue
+        if str(ignore_val or "").strip().upper() == "X":
+            skipped_ignored += 1
             continue
         if not image_val or not str(image_val).strip():
             skipped_no_choice += 1
@@ -114,6 +120,7 @@ def main() -> None:
     print(f"Fil opdateret: {SPORT_PROGRAM_OVERRIDES_FILE}")
     print(f"  Nye/ændrede overrides skrevet : {updated:,}")
     print(f"  Allerede identiske (uændret)  : {unchanged:,}")
+    print(f"  Ignorerede rækker (sprunget over): {skipped_ignored:,}")
     print(f"  Rækker uden valg (sprunget over): {skipped_no_choice:,}")
     print()
     print("Kør 'python3 scripts/enrich_epg.py' igen for at få de nye billeder ind i dine XML-filer.")
