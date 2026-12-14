@@ -1633,7 +1633,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/1XzaLZ80qo7vJWR6i6EFajDsRWF.jpg" /></programme>
   <programme start="20261216003500 +0000" stop="20261216020000 +0000" channel="dr2.dk">
     <title lang="da">En vild familie</title>
     <desc lang="da">'En vild familie'. De lever i harmoni med naturen. På en lille gård i en norsk skov lever Maria og Nik og deres fire børn et vildt og frit hippie-liv med hjemmeskoling, selvforsyning og tid til samvær. Men da tragedien rammer, tvinges familien til at genoverveje deres idylliske tilværelse i skoven. Gennem flere år følger vi dem, mens de forsøger at accepterer tabet og sorgen, møder dilemmaer og må træffe det radikale livsvalg at vende tilbage til den moderne verden. Tilladt for: 11.</desc>
@@ -2146,12 +2146,12 @@
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 1. 'Sjælland'. Tag med hjem til en projektleder, en grafiker, en lærervikar, en kreativ direktør og en tømrermester og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi på Sjælland. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261215014000 +0000" stop="20261215021500 +0000" channel="tv2.dk">
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 2. 'Jylland og Fyn'. Tag med hjem til en museumsleder, en bestyrelsesformand, en kunstner, en skolelærer og en klinikassistent og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi i Jylland og på Fyn. Tilladt for: A.</desc>
     <category lang="da">Show</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261215021500 +0000" stop="20261215030000 +0000" channel="tv2.dk">
     <title lang="da">Ingemann, Fyn &amp; Lolland-Falster</title>
     <desc lang="da">Sæson: 1. Episode: 4. 'Hestesafari, Dodekalitten og verdens største blide'. Denne gang skifter Peter Ingemann knallerten ud med en ATV for at tage på hestesafari i Langelands smukke natur. Guiden er skovløberen Max, hvis hjemmebryggede øl imponerer næsten lige så meget som de vilde heste. Peter drager videre til Lolland, hvor han blandt andre møder kunstneren Thomas, der på tiende år er i gang med at hugge 12 enorme sten om til Lollands nye vartegn - Dodekalitten. Turen ender med en rejse tilbage i tiden på Middelaldercentret, hvor museumsinspektøren Thit lader en begejstret Peter affyre verdens største blide. Tilladt for: A.</desc>
@@ -2306,12 +2306,12 @@
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 3. 'København &amp; Frederiksberg'. Tag med hjem til en guldsmed, en iværksætter, en illustrator, en stylist og en indretningskonsulent og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi på Frederiksberg og i København. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261216011500 +0000" stop="20261216015500 +0000" channel="tv2.dk">
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 4. 'Jylland'. Tag med hjem til en frisør, en møbelhandler, en yogainstruktør, en tæppedesigner og en bygningskonstruktør og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi i Jylland. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261216015500 +0000" stop="20261216030000 +0000" channel="tv2.dk">
     <title lang="da">Ingemann, Fyn &amp; Lolland-Falster</title>
     <desc lang="da">Sæson: 1. Episode: 5. 'Falsters hvide guld, Marielyst og Claus Jensen'. Denne gang indtager Peter Ingemann fine Falster. Han tager i marken med roebonden Steffan for at smage på Falsters hvide guld. Peter udforsker Marielyst på knallert med sin gamle ven og ejendomsmægler Peter Askholm. Sammen med ham gætter Peter - med begrænset succes - sommerhuspriser ved den populære ferieperle. Og endelig sparker Peter bold med landsholdskæmpen Claus Jensen, der i dag har lagt sit hjerteblod i øens bedste fodboldhold. Tilladt for: A.</desc>
@@ -2456,7 +2456,7 @@
     <title lang="da">Ups, vi er voksne - Julespecial</title>
     <desc lang="da">'Ups, vi er voksne - Julespecial'. Jeff har støvet julemandskostumet af og taget Caroline under armen til et kursus i julemad. Mens Sarah og Tilde pynter op, og Lasse jagter en særudgave af yndlingsjulekalenderen, har drillenissen igen været på spil på Valbyholm. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/1yuXnmcKWMCwpkUPqTxvbyF3PsA.jpg" /></programme>
   <programme start="20261216211500 +0000" stop="20261216221000 +0000" channel="tv2.dk">
     <title lang="da">Jul i julemandens land</title>
     <desc lang="da">'Jul i julemandens land'. I julemandens officielle hjem - Rovaniemi i Lapland - er det jul hele året rundt. Men når vintersæsonen nærmer sig, har folkene bag magien travlt. Tilladt for: A.</desc>
@@ -2482,12 +2482,12 @@
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 5. 'Sjælland'. Tag med hjem til en butiksindehaver, en brilleagent, en foreningsformand, en headhunter og en blogger og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi på Sjælland. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261217004000 +0000" stop="20261217012000 +0000" channel="tv2.dk">
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 6. 'Fyn'. Tag med hjem til en vognmand, en HR-chef, en læge, en designer og en projektleder og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi på Fyn. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261217012000 +0000" stop="20261217021000 +0000" channel="tv2.dk">
     <title lang="da">Ingemann, Fyn &amp; Lolland-Falster</title>
     <desc lang="da">Sæson: 1. Episode: 6. 'Fra Tåsinge til Kerteminde'. Peter Ingemann og Puch'en ser denne gang nærmere på den østlige del af Fyn. Han oplever højskoleånden på Oure, og besøger arkæologerne på Nyborg Slot, der graver efter spor af fortiden. Han lægger vejen forbi en lille familievirksomhed med en stor passion for gin. Og så er det med ærefrygt, at Peter skal synge duet med Troels Trier, som er ét af hans største idoler. Tilladt for: A.</desc>
@@ -2673,12 +2673,12 @@
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 7. 'Jylland'. Tag med hjem til en elinstallatør, en direktør, en sygeplejerske, en psykolog og en designlærer og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi i Jylland. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261218022000 +0000" stop="20261218030000 +0000" channel="tv2.dk">
     <title lang="da">Hvem bor her?</title>
     <desc lang="da">Sæson: 2. Episode: 8. 'København'. Tag med hjem til en sælger, en chefkonsulent, en vinbarejer, en boligstylist og en redaktør og gæt, hvem der bor hvor. De fem almindelige danskere kommer indenfor hos hinanden og gætter med - kun ud fra navn og profession. De får masser af inspiration af hinanden - og ikke mindst muligheden for at vinde 10.000 kroner. Livsstilseksperten Christian Grau er vært, og vi kommer rundt i hele landet - denne gang er vi i København. Tilladt for: A.</desc>
     <category lang="da">Fritid</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/rvLQX4hjDZhEgG5d9LBFeeO1mgy.jpg" /></programme>
   <programme start="20261218030000 +0000" stop="20261218050000 +0000" channel="tv2.dk">
     <title lang="da">Nyhederne og Vejret</title>
     <desc lang="da">Sæson: 2026. '18.12.2026 04:00.'. Nyhederne fra ind- og udland samt en kort gennemgang af vejret for i dag og de næste dage. Tilladt for: A.</desc>
@@ -4511,7 +4511,7 @@
       <actor>Ejner Federspiel</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/edkMjUeTL6iGJGlxce9c4IWCuNU.jpg" /></programme>
   <programme start="20261215212000 +0000" stop="20261215221000 +0000" channel="tv2charlie.dk">
     <title lang="da">Jul på Graceland</title>
     <desc lang="da">'Jul på Graceland'. Vær med til at synge julen ind på Elvis Presleys berømte familiehjem, Graceland, med nogle af musikkens største stjerner, blandt andre Lana Del Rey og Post Malone. Gamle venner deler også minder og hjemmevideoer med 'The King'. Tilladt for: A.</desc>
@@ -4858,7 +4858,7 @@
     <title lang="da">Danmarks største Kandis-koncert</title>
     <desc lang="da">'Danmarks største Kandis-koncert'. Det oser af kærlighed og fællessang, når et af Danmarks mest populære og folkekære danseorkestre inviterer til koncert i Bella Arena i København og løfter taget med hits som 'Lonnie fra Berlin', 'En lille ring af guld' og 'Hotel Himmel'. Tilladt for: A.</desc>
     <category lang="da">Musik</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/kg4J937gcwY3rUKSc5z5z2StX72.jpg" /></programme>
   <programme start="20261216215000 +0000" stop="20261216223500 +0000" channel="tv2charlie.dk">
     <title lang="da">Hvem vil være millionær? Classic</title>
     <desc lang="da">Sæson: 19. Episode: 16. 'Malene Hansen &amp; Kristian Peter Sjøgren + Eva Hjort &amp; Anders Tolsgaars Nielsen'. Fordommene stortrives, når Hans Pilgaard får besøg af ti bonderøve og byrotter. Ingen af dem kunne forestille sig at bytte deres liv ud. Enten elsker de landlivets fred og ro, eller også kan de umuligt undvære det pulserende liv i storbyen. Nu skal de finde ud af at spille sammen, for der en million kroner på højkant. Se, hvordan det går, når caffe latte-pigen møder landbrugsmedhjælperen i 'Hvem vil være millionær?'. Tilladt for: A.</desc>
@@ -5213,7 +5213,7 @@
       <actor>Buster Larsen</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/9wtXya1UIDMBx3jK2FJ7CKW9hOX.jpg" /></programme>
   <programme start="20261217213000 +0000" stop="20261217221000 +0000" channel="tv2charlie.dk">
     <title lang="da">Spørg Charlie - jul</title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Den veganske svigerdatter'. Kan man tillade sig at servere traditionel julemad, når den nye svigerdatter er veganer, eller skal den stå på nøddesteg og grønne linser? Det er der stor uenighed om - både i spørgerens hjem og i panelet. Til gengæld er Anders Blichfeldt, Cecilie Frøkjær, Silas Holst og Sofie Linde enige i, at en beruset far skulle have holdt en frygtelig sandhed for sig selv frem for at sætte familieidyllen over styr. Tilladt for: A.</desc>
@@ -9068,7 +9068,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/3hnmzMUUwQr8zdMt9X5gg8OHjII.jpg" /></programme>
   <programme start="20261215231000 +0000" stop="20261216002000 +0000" channel="kanal5.dk">
     <title lang="da">Criminal Minds</title>
     <desc lang="da">Sæson: 14. Episode: 7. 'Twenty Seven'. Det er bogstaveligt talt et kapløb mod tiden, da BAU forsøger at fange de selvtægsmænd, der har stået bag en række af angreb. Angrebene sker nemlig med 27 minutter mellemrum. Instruktør: Sharat Raju. Medvirkende: Joe Mantegna, Matthew Gray Gubler, A.J. Cook, Kirsten Vangsness. Tilladt for: 15.</desc>
@@ -60919,7 +60919,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/6ruANkfJv7oPD0AO9sQIsYQs6V3.jpg" /></programme>
   <programme start="20261215231000 +0000" stop="20261216010000 +0000" channel="viasataction.dk">
     <title lang="da">2 Fast 2 Furious</title>
     <desc lang="da">'2 Fast 2 Furious'. Hårdt-pumpende ”streetracing” eksploderer i Miamis gader. Utrolige biler bliver presset til det yderste. Smukke piger og en livsstil, der er værd at dø for - det er 2 Fast, 2 Furious. Den Oscar-nominerede instruktør, John Singleton (Boyz N Da Hood), giver dig den adrenalin- og oktanpumpende opfølger til ”The Fast and The Furious”. Brian O’Conner (Paul Walker) har mistet sit job, efter at han har ladet sin ven, Dom Toretto en ”streetracende” forbryderchef, flygte fra lovens lange arm. Nu er han tilbage i Miami med sin gamle ven, Roman Pearce (Tyrese). Brian arbejder under dække for politiet for at undgå at blive straffet for sine handlinger. Han hjælper den pragtfulde Monica Fuentes (Eva Mendes) med at finde en lyssky Miami forretningsmand, og han kører ”streetracing” igen – denne gang med livet som indsats... Instruktør: John Singleton. Medvirkende: Paul Walker, Tyrese Gibson, Cole Hauser, Eva Mendes. Tilladt for: 15.</desc>
@@ -61211,7 +61211,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/6ruANkfJv7oPD0AO9sQIsYQs6V3.jpg" /></programme>
   <programme start="20261217032000 +0000" stop="20261217050000 +0000" channel="viasataction.dk">
     <title lang="da">The Spy Next Door</title>
     <desc lang="da">'The Spy Next Door'. Bob Ho er en international superagent, der har prøvet det meste... biljagter, eksplosioner, fald fra høje bygninger... you name it. Men intet kan måle sigmed hans næste store opgave: En weekend som babysitter for hans kærestes tre møgunger! Morgenmad og skolepenge er én side af sagen. Men da lillebror får gjort en russisk terrorist sur, tager weekenden en helt ny drejning! Man bliver aldrig træt af at se Jackie Chan i aktion - og Jackie Chan bliver aldrig forgammel til konstant at udforske sine egne kampsportsteknikker og halsbrækkende stunts - selv når tre små møgunger erhans farligste fjender! Instruktør: Brian Levant. Medvirkende: Jackie Chan, Amber Valletta, Billy Ray Cyrus, Madeline Carroll. Tilladt for: 7.</desc>
@@ -61670,7 +61670,7 @@
       <actor>Rachel Mohlin</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/AFARu1hjTUhflP4VRWSVpnoWFO.jpg" /></programme>
   <programme start="20261215000000 +0000" stop="20261215020000 +0000" channel="viasatfamily.dk">
     <title lang="da">Bridget Jones' Baby</title>
     <desc lang="da">'Bridget Jones' Baby'. I 40'erne og single igen. Bridget har slået op med Mark Darcy og beslutter at koncentrere sig om sit arbejde. Så møder hun den flotte amerikaner Jack, og pludselig er der alligevel gang i kærlighedslivet. Snart opdager Bridget, at hun er gravid, men der er et lille problem. Bridget kan nemlig kun være 50 procent sikker på, hvem der er barnets far... Instruktør: Sharon Maguire. Medvirkende: Renée Zellweger, Gemma Jones, Jim Broadbent, Sally Phillips. Tilladt for: 15.</desc>
@@ -61856,7 +61856,7 @@
       <actor>Hannah Gadsby</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/i9j8pMCOMfBLiAi2j2NheFjNGbE.jpg" /></programme>
   <programme start="20261215200000 +0000" stop="20261215220000 +0000" channel="viasatfamily.dk">
     <title lang="da">Daddy's Home</title>
     <desc lang="da">'Daddy's Home'. Brad, der altid har drømt om den perfekte familie, er fast besluttet på at blive den bedste stedfar for sin nye kones børn. Men da deres biologiske far, Dusty dukker uventet op, bliver Brads idylliske familieliv vendt på hovedet, og han må tage kampen op med Dusty. Instruktør: Sean Anders. Medvirkende: Will Ferrell, Mark Wahlberg, Linda Cardellini, Thomas Haden Church. Tilladt for: 11.</desc>
@@ -61937,7 +61937,7 @@
       <actor>Rachel Mohlin</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/AFARu1hjTUhflP4VRWSVpnoWFO.jpg" /></programme>
   <programme start="20261216040000 +0000" stop="20261216060000 +0000" channel="viasatfamily.dk">
     <title lang="da">Sinbad - Legenden fra de syv have</title>
     <desc lang="da">'Sinbad - Legenden fra de syv have'. Gør jer klar til masser af sjov, konstant spænding og mange gode grin i denne flotte version af det klassiske eventyr. Tag med vores pralende helt Sinbad, hans trofaste (men savlende) hundemedhjælper Spike og den modige prinsesse Marina, når de kæmper mod gudinden for kaos og hendes onde monstre for at redde deres bedste vens liv. Instruktører: Patrick Gilmore, Tim Johnson. Medvirkende: Brad Pitt, Catherine Zeta-Jones, Joseph Fiennes, Michelle Pfeiffer. Tilladt for: A.</desc>
@@ -62110,7 +62110,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/9l4x1i9WDOX0pCOKaOf5MeDUc2o.jpg" /></programme>
   <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="viasatfamily.dk">
     <title lang="da">Lyrro</title>
     <desc lang="da">'Lyrro'. Ude godt, men hjemme bedst? Nej, det passer vist ikke rigtig - og det har det nok aldrig gjort. "Lyrro - ud- og indvandrerne" er en sketchbaseret film, der handler om, at mennesket altid har flyttet sig. Nogle gange er vi på flugt fra noget, andre gange søger vi noget nyt. Måske er græsset grønnere et andet sted, og måske bliver vi bedre mennesker, hvis bare vi kunne flytte langt, langt væk. Instruktør: Peter Dalle. Medvirkende: Suzanne Reuter, Peter Dalle, Johan Ulveson, Claes Månsson. Tilladt for: A.</desc>
@@ -62185,7 +62185,7 @@
       <actor>Hannah Gadsby</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/i9j8pMCOMfBLiAi2j2NheFjNGbE.jpg" /></programme>
   <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="viasatfamily.dk">
     <title lang="da">Svaneprinsessen - Historien om en kongelig familie</title>
     <desc lang="da">'Svaneprinsessen - Historien om en kongelig familie'. Prins Derek og prinsesse Odette adopterer en lille pige ved navn Alise, men hun bliver kidnappet fra dem af en gruppe flyvende egern, der tror, at hun er ond. Nu må kongehuset ud på redningsmission. Instruktør: Richard Rich. Medvirkende: James Arrington, Laura Bailey, Joel Bishop, Joel Bishop. Tilladt for: 7.</desc>
@@ -62318,7 +62318,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/zcQuLGIxizW02UYdeNNIORK9AK8.jpg" /></programme>
   <programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="viasatfamily.dk">
     <title lang="da">Anchorman: Fortsat flimmer på skærmen</title>
     <desc lang="da">'Anchorman: Fortsat flimmer på skærmen'. Efter at have byttet San Diego ud med New York, lever Ron BUrgundy det gode liv med sin hustru, Veronica Corningstone og sønnen Walter Burgundy.Men alt ændrer sig da chefen beslutter sig for at forfremme Veronica til nyhedsvært på fuld tid, og samtidig fyre Ron. Nu på vej tilbage til San Diego er Ron slået ud af kurs og arbejder deltids i Sea World. Han redning kommer i form af chefen for verdens første 24 timers nyheds-tvkanal, Freddie Schapp. Instruktør: Adam McKay. Medvirkende: Will Ferrell, Christina Applegate, Paul Rudd, Steve Carell. Tilladt for: 15.</desc>
@@ -62378,7 +62378,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/9l4x1i9WDOX0pCOKaOf5MeDUc2o.jpg" /></programme>
   <programme start="20261218020000 +0000" stop="20261218040000 +0000" channel="viasatfamily.dk">
     <title lang="da">Lyrro</title>
     <desc lang="da">'Lyrro'. Ude godt, men hjemme bedst? Nej, det passer vist ikke rigtig - og det har det nok aldrig gjort. "Lyrro - ud- og indvandrerne" er en sketchbaseret film, der handler om, at mennesket altid har flyttet sig. Nogle gange er vi på flugt fra noget, andre gange søger vi noget nyt. Måske er græsset grønnere et andet sted, og måske bliver vi bedre mennesker, hvis bare vi kunne flytte langt, langt væk. Instruktør: Peter Dalle. Medvirkende: Suzanne Reuter, Peter Dalle, Johan Ulveson, Claes Månsson. Tilladt for: A.</desc>
