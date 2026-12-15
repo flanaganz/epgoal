@@ -1912,7 +1912,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/wGThIHbb33zMv9e758Xa9IH8KZE.jpg" /></programme>
   <programme start="20261218175000 +0000" stop="20261218183000 +0000" channel="dr2.dk">
     <title lang="da">Hvornår var det nu det var</title>
     <sub-title lang="da">(17:17)</sub-title>
@@ -3783,7 +3783,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/1bXj0XVVUhySnNZsaMbCMmRwLtX.jpg" /></programme>
   <programme start="20261218215000 +0000" stop="20261218230500 +0000" channel="tv2zulu.dk">
     <title lang="da">Mikkel Klint Thorius - 100% Måske</title>
     <desc lang="da">'Mikkel Klint Thorius - 100% Måske'. Mikkel Klint Thorius er klar med sit tredje onemanshow. Showet tager udgangspunkt i de tendenser, der præger vores land og samfund, hykleri og idioti udstilles, og vigtigst af alt skal der skraldgrines. Tilladt for: 7.</desc>
@@ -26618,7 +26618,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/ifB4VLKnwJ0sTF48uuffrfaQVoZ.jpg" /></programme>
   <programme start="20261218074500 +0000" stop="20261218084000 +0000" channel="tv3max.dk">
     <title lang="da">Rust Valley Restorers</title>
     <desc lang="da">Sæson: 5. Episode: 1. 'Scout’s Honour'. Mike starter sit femte år i branchen ved at slå sig sammen med sine brødre for at genoplive en familiearv, mens en chokerende udsættelsesvarsel ryster Rust Bros' status quo. Tilladt for: A.</desc>
@@ -68735,7 +68735,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2lbJNKvoQdLtBIZENzOEbZA4PeU.jpg" /></programme>
   <programme start="20261218203000 +0000" stop="20261218205000 +0000" channel="drramasjang.dk">
     <title lang="da">Godnat - nu går vi i seng</title>
     <desc lang="da">Sæson: 1. Episode: 5. 'Godnat, nu går vi i seng'. Ramasjang har lagt sig til ro. Tilladt for: A.</desc>
