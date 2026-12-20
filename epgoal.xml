@@ -717,7 +717,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/nJ505PcCN40aUA1vjBt0doYErKy.jpg" /></programme>
   <programme start="20261221161500 +0000" stop="20261221163000 +0000" channel="dr1.dk">
     <title lang="da">TVA</title>
     <desc lang="da">Sæson: 2026. Episode: 1511. '21.12.2026'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
@@ -1017,7 +1017,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/nJ505PcCN40aUA1vjBt0doYErKy.jpg" /></programme>
   <programme start="20261222161500 +0000" stop="20261222163000 +0000" channel="dr1.dk">
     <title lang="da">TVA</title>
     <desc lang="da">Sæson: 2026. Episode: 1516. '22.12.2026'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
@@ -1308,7 +1308,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/nJ505PcCN40aUA1vjBt0doYErKy.jpg" /></programme>
   <programme start="20261223152500 +0000" stop="20261223163000 +0000" channel="dr1.dk">
     <title lang="da">Harald og Sonja</title>
     <sub-title lang="da">(4:4)</sub-title>
@@ -1317,7 +1317,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/nJ505PcCN40aUA1vjBt0doYErKy.jpg" /></programme>
   <programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="dr1.dk">
     <title lang="da">På sporet af julens sange: Højt fra træets grønne top</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Højt fra træets grønne top'. Mette Frisk og Phillip Faber finder frem til den lejlighed, hvor "Højt fra træets grønne top" blev sunget første gang. For hvad er historien bag en af julens allerstørste sange? Er det en rigtig familie, vi synger om, og hvorfor er netop den julesang blevet så stort et hit? "På sporet af julens sange" går tilbage i tiden og sætter scenen for, hvordan vores fælles sangskat blev skabt. Tilladt for: A.</desc>
@@ -1821,13 +1821,13 @@
     <sub-title lang="da">(1:2)</sub-title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Alletiders julefilm'. Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/pcJKSmk6wyP0jcBpG0QYJyIbWoy.jpg" /></programme>
   <programme start="20261221162000 +0000" stop="20261221170500 +0000" channel="dr2.dk">
     <title lang="da">Alletiders julefilm</title>
     <sub-title lang="da">(2:2)</sub-title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Alletiders julefilm'. Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/pcJKSmk6wyP0jcBpG0QYJyIbWoy.jpg" /></programme>
   <programme start="20261221170500 +0000" stop="20261221180000 +0000" channel="dr2.dk">
     <title lang="da">Tom Hanks - Den almindelige helt</title>
     <desc lang="da">'Tom Hanks - Den almindelige helt'. Hvem kan ikke lide Tom Hanks? Fra 'Forrest Gump' til ' Mirakel på Hudsonfloden' og 'Cast Away' er skuespilleren blevet indbegrebet af den helt almindelige helt. Gennem 40 år har han med sine jordnære karakterer formået at samle mennesker på tværs af samfundslag. Samtidig har hans ligefremme og sympatiske personlighed gjort ham til en af USA's mest elskede stjerner. Men i et stadig mere splittet land kan Hollywoods folkekære skuespiller stadig samle nationen? Fransk dokumentar 2026. Tilladt for: 11.</desc>
@@ -2027,7 +2027,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/cviBk4MS3Fc1rp9Gst3rX1OqHHd.jpg" /></programme>
   <programme start="20261222154000 +0000" stop="20261222162000 +0000" channel="dr2.dk">
     <title lang="da">Kammesjukjul</title>
     <desc lang="da">'Kammesjukjul'. Nils Malmros' selvbiografiske drama i børnehøjde om drengen Mads, der sammen med vennen Harald arrangerer en juletræsfest for kammeraterne. Vejen til begivenheden er dog brolagt med en del løgne og en del tyverier. Instruktør: Nils Malmros. Medvirkende: Morten Reinholdt-Møller, Harald Micklander, Johnny Nissen, Søren Pilmark. Tilladt for: A.</desc>
@@ -2125,13 +2125,13 @@
     <sub-title lang="da">(1:2)</sub-title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Alletiders julefilm'. Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/pcJKSmk6wyP0jcBpG0QYJyIbWoy.jpg" /></programme>
   <programme start="20261223004000 +0000" stop="20261223011500 +0000" channel="dr2.dk">
     <title lang="da">Alletiders julefilm</title>
     <sub-title lang="da">(2:2)</sub-title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Alletiders julefilm'. Et muntert og kærligt kig på en række højtelskede julefilm - fra 'Fars fede juleferie' til 'Alene hjemme'. Præsenteret af blandt andre Tom Hanks. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/pcJKSmk6wyP0jcBpG0QYJyIbWoy.jpg" /></programme>
   <programme start="20261223011500 +0000" stop="20261223024800 +0000" channel="dr2.dk">
     <title lang="da">Gartneren, buddhisten og spionen</title>
     <desc lang="da">'Gartneren, buddhisten og spionen'. Hans liv er fuld af hemmeligheder og bedrag. I fem år udgiver Rob Moore sig for at være journalist for at vinde anti-asbest-aktivisters tillid. I virkeligheden arbejder han som spion for asbestindustrien. Da hans sande identitet afsløres, rammer det aktivisterne hårdt. Rob hævder at være whistleblower, og inviterer to journalister til at undersøge hans påstande. Men da de begynder at grave i sagen, opdager de, at intet er, som det ser ud til. Norsk dokumentar fra 2025. (Gartneren, buddhisten og spionen) Tilladt for: 11.</desc>
@@ -2247,7 +2247,7 @@
       <actor>Jens Brenaa</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/uQ4XHGyHAVlkNQLYQeDmhuOQuhF.jpg" /></programme>
   <programme start="20261223153000 +0000" stop="20261223160500 +0000" channel="dr2.dk">
     <title lang="da">Reklamer til Tiden</title>
     <sub-title lang="da">(3:8)</sub-title>
@@ -2365,7 +2365,7 @@
       <actor>Peter Stormare</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/aF2JR6wIEGnVcpzjqzbRw9iadEL.jpg" /></programme>
   <programme start="20261224020500 +0000" stop="20261224025500 +0000" channel="dr2.dk">
     <title lang="da">Tom Hanks - Den almindelige helt</title>
     <desc lang="da">'Tom Hanks - Den almindelige helt'. Hvem kan ikke lide Tom Hanks? Fra 'Forrest Gump' til ' Mirakel på Hudsonfloden' og 'Cast Away' er skuespilleren blevet indbegrebet af den helt almindelige helt. Gennem 40 år har han med sine jordnære karakterer formået at samle mennesker på tværs af samfundslag. Samtidig har hans ligefremme og sympatiske personlighed gjort ham til en af USA's mest elskede stjerner. Men i et stadig mere splittet land kan Hollywoods folkekære skuespiller stadig samle nationen? Fransk dokumentar 2026. Tilladt for: 11.</desc>
@@ -2847,7 +2847,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/6VaN5VDtgHdT18HDHVcNWTTAVde.jpg" /></programme>
   <programme start="20261222151500 +0000" stop="20261222155000 +0000" channel="tv2.dk">
     <title lang="da">Ludvig og Julemanden</title>
     <sub-title lang="da">(22)</sub-title>
@@ -2932,7 +2932,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/3aP4YrCwgev23WM6Pq1iHFDA3ir.jpg" /></programme>
   <programme start="20261222212000 +0000" stop="20261222232000 +0000" channel="tv2.dk">
     <title lang="da">Bossen og bumsen</title>
     <desc lang="da">'Bossen og bumsen'. For at få afgjort hvorvidt det er arv eller miljø, der skaber en god forretningsmand, indgår de to ældre rigmænd Randolph og Mortimer (Ralph Bellamy og Don Ameche) et væddemål. De fyrer deres aristokratiske direktør Louis Winthorpe III (Dan Aykroyd) - og ansætter i hans sted den hjemløse bums Billy Ray Valentine (Eddie Murphy)! Billy er en hurtigsnakkende plattenslager, der selvfølgelig er lykkelig for sin bratte opstigning fra rendestenen til samfundets top, men da han opdager baggrunden for sit nye liv, føler han sig manipuleret med. Nu opsøger han Louis og sammen planlægger de hævn. Instruktør: John Landis. Medvirkende: Eddie Murphy, Dan Aykroyd, Ralph Bellamy, Don Ameche. Tilladt for: 11.</desc>
@@ -3016,7 +3016,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/3aP4YrCwgev23WM6Pq1iHFDA3ir.jpg" /></programme>
   <programme start="20261223133000 +0000" stop="20261223152000 +0000" channel="tv2.dk">
     <title lang="da">To på flugt</title>
     <desc lang="da">'To på flugt'. Da kongerigets mest eftersøgte – og charmerende – tyv, Flynn Rider, gemmer sig i et mystisk tårn, bliver han taget til fange af Rapunzel, en smuk og ilter teenager med 20 meter langt, magisk, gyldent hår. Hun har været spærret inde i tårnet i årevis og laver nu en aftale med den smukke tyv for at komme ud. De to stikker af sammen med super-politihesten Maximus og den overbeskyttende kamæleon Pascal. Instruktører: Nathan Greno, Byron Howard. Medvirkende: Mandy Moore, Zachary Levi, Donna Murphy, Ron Perlman. Tilladt for: A.</desc>
@@ -3117,7 +3117,7 @@
       <actor>Gerry Bamman</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/3ZR04eHcU4h1pJIUZydcu2jSVU.jpg" /></programme>
   <programme start="20261223213500 +0000" stop="20261223234000 +0000" channel="tv2.dk">
     <title lang="da">Coming to America</title>
     <desc lang="da">'Coming to America'. Den stenrige afrikanske prins Akeem (Eddie Murphy) og hans tro følgesvend Semmi (Arsenio Hall) rejser af kedsomhed til New York, hvor de giver sig ud for at være fattige udvekslingsstudenter. De flytter ind på et luset hotel og får jobs i en burgerbar. Men det er svært at holde dobbeltspillet kørende - især da Akeem og Semmi begge forelsker sig. Instruktør: John Landis. Medvirkende: Eddie Murphy, Paul Bates, Garcelle Beauvais, Feather. Tilladt for: 11.</desc>
@@ -3672,7 +3672,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/y1w6Iv9Q8ZXPIG6tygW86csaJZt.jpg" /></programme>
   <programme start="20261221213500 +0000" stop="20261221222500 +0000" channel="tv2zulu.dk">
     <title lang="da">Date mig nøgen - the good, the bad and the kinky</title>
     <desc lang="da">Sæson: 1. Episode: 4. 'Date mig nøgen - the good, the bad and the kinky'. Der er noget for enhver smag denne gang, hvor der er mulighed for at gense det polyamorøse par, der er på jagt efter en partner. Eller parret, der elsker at lege med flødeskum og jordbær! Eller fetichisten Glynn, der er vild med fødder. Tilladt for: 11.</desc>
@@ -3939,7 +3939,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/ifVXwer6yXHC8HAAq9GW0RP5Q4b.jpg" /></programme>
   <programme start="20261222215000 +0000" stop="20261222224500 +0000" channel="tv2zulu.dk">
     <title lang="da">Date mig nøgen - happy endings</title>
     <desc lang="da">Sæson: 1. Episode: 5. 'Date mig nøgen - happy endings'. Denne gang vil der være mulighed for at opleve eller genopleve de øjeblikke, hvor der opstod sød musik i studiet, og de helt rigtige par blev dannet. Tilladt for: 11.</desc>
@@ -4759,7 +4759,7 @@
       <actor>Palle Huld</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/tlfU1BoSVHD8bZlMsiVq9huU6Mx.jpg" /></programme>
   <programme start="20261221160500 +0000" stop="20261221175000 +0000" channel="tv2charlie.dk">
     <title lang="da">Familien Gyldenkål</title>
     <desc lang="da">'Familien Gyldenkål'. Familien Iversen er rigtig godt gammeldags trætte af myndigheder, skrankepaver og arbejdsgivere. De er efterhånden blevet klædt af til skindet og der er tilmed blevet lukket for lys, gas, vand og telefon. Nu skal det være slut - der skal andre boller på suppen! Familien tager navneforandring til det flotte Gyldenkål - og nu kan det nok være, der kommer fart over feltet. Med et utal af festlige og snedige tricks tager familien en ustyrlig omgang gas på alt og alle og stryger med fuld fart mod millionærtilværelsen - med et godt grin i skægget. Instruktør: Gabriel Axel. Medvirkende: Axel Strøbye, Kirsten Walther, Karen Lykkehus, Bertel Lauring. Tilladt for: A.</desc>
@@ -4777,7 +4777,7 @@
       <actor>Lily Broberg</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/zeMC0wtsG5fcRsq8d9de27ZkT9u.jpg" /></programme>
   <programme start="20261221175000 +0000" stop="20261221185000 +0000" channel="tv2charlie.dk">
     <title lang="da">Hvem vil være millionær?</title>
     <desc lang="da">Sæson: 2. Episode: 9. 'Hvem vil være millionær?'. Christian Degn får besøg af Jens fra Odense, der er kæmpe quizentusiast. Jens har en enorm paratviden og håber derfor at kunne gå langt i spillet. Det har han også brug for. Jens har nemlig lovet sin kæreste, at pengene kan gå til deres drømmebryllup. Og så får Christian også Lasse fra København i stolen. Tilladt for: A.</desc>
@@ -4857,7 +4857,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261222013000 +0000" stop="20261222022500 +0000" channel="tv2charlie.dk">
     <title lang="da">Dalgliesh</title>
     <desc lang="da">Sæson: 2. Episode: 2. 'Dalgliesh'. Endnu et lig dukker op, og snart kan Dalgliesh og Miskin afsløre et net af utroskab og løgne i det lille lokalsamfund. Instruktør: Geoffrey Sax. Medvirkende: Shanaya Rafaat, Bertie Carvel, Richard Harrington, Sam Hoare. Tilladt for: 15.</desc>
@@ -4878,7 +4878,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261222022500 +0000" stop="20261222031500 +0000" channel="tv2charlie.dk">
     <title lang="da">Mord mellem linjerne</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Et umage makkerpar'. Da Allies nære ven dør under mystiske omstændigheder, går krimiforfatteren på jagt efter sandheden og kommer på kant med både kriminalbetjent Jack Kerrigan og den ambitiøse podcaster Andi Walker. Tilladt for: 11.</desc>
@@ -5116,7 +5116,7 @@
       <actor>Poul Thomsen</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/6d4ItUVd6sfmzIOxS3RmHpTAeMf.jpg" /></programme>
   <programme start="20261222161500 +0000" stop="20261222174500 +0000" channel="tv2charlie.dk">
     <title lang="da">Familien Gyldenkål sprænger banken</title>
     <desc lang="da">'Familien Gyldenkål sprænger banken'. Her har vi igen den fantastiske danske familie, der tør - hvor andre betaler! Nu kniber det med pengene til terminen - og det er den forfærdelige direktør Baghmann, stærkt spillet af Volmer Sørensen, der begærer familiens hus på tvangsauktion. Baghmann ejer Fidusbanken. Charles Gyldenkåls geniale slagplan indebærer et festfyrværkeri af forrygende forklædninger. Luften er tyk af fiduser og man får opskriften på, hvordan man kan blive millionær - uden at tjene en krone. Her er det dansk films populæreste navne, der på afvæbnende, satirisk topplan gennemfører kuppet, så der grines både højt og længe... Instruktør: Gabriel Axel. Medvirkende: Axel Strøbye, Kirsten Walther, Karen Lykkehus, Bertel Lauring. Tilladt for: A.</desc>
@@ -5134,7 +5134,7 @@
       <actor>Grethe Sønck</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/3FScvhtDYenxowM8mdqS4qT3e9T.jpg" /></programme>
   <programme start="20261222174500 +0000" stop="20261222184000 +0000" channel="tv2charlie.dk">
     <title lang="da">Hvem vil være millionær?</title>
     <desc lang="da">Sæson: 2. Episode: 10. 'Hvem vil være millionær?'. Christian Degn har endnu en gang en million kroner på højkant, for 15 rigtige svar. Og denne gang kunne godt gå hen og blive en rigtig dyr omgang for Christian. Han har nemlig besøg af Lasse fra København, der blot er fire rigtige svar fra millionen. Til gengæld har Lasse brugt alle sine livliner, så spørgsmålet er, hvor langt det rækker? Tilladt for: A.</desc>
@@ -5241,7 +5241,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261223011000 +0000" stop="20261223020500 +0000" channel="tv2charlie.dk">
     <title lang="da">Dalgliesh</title>
     <desc lang="da">Sæson: 2. Episode: 4. 'Dalgliesh'. I takt med at Dalglieshs team afdækker de indviklede motiver bag Venetias død, får de travlt med at redde datteren fra hendes farlige forlovede. Instruktører: Andy Tohill, Ryan Tohill. Medvirkende: Yaseen Aroussi, Daisy Waterstone, Barbara Marten, David Pearse. Tilladt for: 15.</desc>
@@ -5263,7 +5263,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261223020500 +0000" stop="20261223025500 +0000" channel="tv2charlie.dk">
     <title lang="da">Mord mellem linjerne</title>
     <desc lang="da">Sæson: 1. Episode: 3. 'Inspiration til drab'. En morder hærger byen ved at kopiere drabene fra Allies bøger. Frygten spreder sig, mens Allie, Andi og Jack må finde morderen, før endnu en bliver dræbt. Tilladt for: 11.</desc>
@@ -5504,7 +5504,7 @@
       <actor>Lars Høy</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/uOA99gFfpCaoLzgy97aFLIOhaQJ.jpg" /></programme>
   <programme start="20261223161000 +0000" stop="20261223174500 +0000" channel="tv2charlie.dk">
     <title lang="da">Familien Gyldenkål vinder valget</title>
     <desc lang="da">'Familien Gyldenkål vinder valget'. Den kære familie Gyldenkål er på spanden - igen. Efter et mislykket forsøg med ulovlig sightseeing, henvender familien, meget mod Charles' (Axel Strøbye) vilje, sig på bistandskontoret. Her får de overraskende nok både penge og bolig. Men da Charles også bliver tilbudt arbejde, er det slut med at tage imod, og i protest stiller han op til kommunalvalget. Familien Gyldenkål går ind i valgkampen med fuld musik, og det ender med at Charles får en plads i den nye kommunalbestyrelse. Men så får han tilbud om en million i bytte for en byggetilladelse, og Charles elsker milloner. Instruktør: Bent Christensen. Medvirkende: Axel Strøbye, Kirsten Walther, Karen Lykkehus, Bertel Lauring. Tilladt for: A.</desc>
@@ -5522,7 +5522,7 @@
       <actor>Judy Gringer</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/k0V0dyvsxZiFWejHkEIAviL9yzX.jpg" /></programme>
   <programme start="20261223174500 +0000" stop="20261223184500 +0000" channel="tv2charlie.dk">
     <title lang="da">Hvem vil være millionær?</title>
     <desc lang="da">Sæson: 2. Episode: 11. 'Hvem vil være millionær?'. Seks nye deltagere kæmper om stolen hos Christian Degn, blandt andre Sara fra Allerød, som skal vise sig at blive et særdeles godt bekendtskab. Sara har fuld fart på i spillet, men spørgsmålet er, om det gode humør holder hele vejen til millionen? Og så møder vi iværksætteren Adela, der i den grad kommer i vanskeligheder, når Christian stiller hende et spørgsmål om sekstabellen. Tilladt for: A.</desc>
@@ -5558,7 +5558,7 @@
       <actor>Hanne Løye</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/bIkABQ6LTYVodQPJvG3oNi958i6.jpg" /></programme>
   <programme start="20261223211000 +0000" stop="20261223215500 +0000" channel="tv2charlie.dk">
     <title lang="da">Spørg Charlie - jul</title>
     <desc lang="da">Sæson: 1. Episode: 4. 'Må man lyve til jul?'. Når nogen nu har gjort sig rigtig meget umage for at finde den perfekte julegave til dig, og du så virkelig synes, gaven er grim, hvad gør du så? Og hvor store skal børnene egentlig være, før man ikke skal snyde med mandlen længere? Det er et par af de dilemmaer, som panelet tager stilling til under kyndig ledelse af Michael Meyerheim. Tilladt for: A.</desc>
@@ -5613,7 +5613,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261224012500 +0000" stop="20261224021500 +0000" channel="tv2charlie.dk">
     <title lang="da">Dalgliesh</title>
     <desc lang="da">Sæson: 2. Episode: 6. 'Dalgliesh'. Efter det rystende fund af endnu et lig går jagten ind på at finde morderen. Dalgliesh og hans team opdager et skandaløst fællesskab i hjertet af museet. Medvirkende: Bertie Carvel, Carlyss Peer, Jeremy Irvine, David Pearse. Tilladt for: 15.</desc>
@@ -5633,7 +5633,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2gI3DwxVMlOErdmqrUByLSLrxU6.jpg" /></programme>
   <programme start="20261224021500 +0000" stop="20261224030500 +0000" channel="tv2charlie.dk">
     <title lang="da">Mord mellem linjerne</title>
     <desc lang="da">Sæson: 1. Episode: 5. 'Et perfekt alibi'. Et liveinterview tager en dyster drejning, da nyheden om et selvmord kommer frem. Selvom intet tyder på mord, aner Allie, Andi og Jack uråd og begynder at grave i sagen. Tilladt for: 11.</desc>
@@ -5981,7 +5981,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/pCwvFxSUXJMc8eBOqCBwOOeQ3Cg.jpg" /></programme>
   <programme start="20261221215500 +0000" stop="20261221235500 +0000" channel="TV3.dk">
     <title lang="da">Clash of the Titans</title>
     <desc lang="da">'Clash of the Titans'. Perseus er født af en gud, men opfostret som en mand. Han ser sig ude af stand til at redde sin familie fra den hævngerrige underverden-gud, Hades. Perseus melder sig efterfølgende frivilligt til en farlig mission for at besejre Hades, før denne erobrer magten fra Zeus og dermed slipper helvedet løs på jorden. Instruktør: Louis Leterrier. Medvirkende: Sam Worthington, Liam Neeson, Ralph Fiennes, Jason Flemyng. Tilladt for: 11.</desc>
@@ -7391,7 +7391,7 @@
       <actor>Miriam Flynn</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/kS4yW1ngtvMMa9SUynbRMbWLWHY.jpg" /></programme>
   <programme start="20261222221500 +0000" stop="20261223003000 +0000" channel="TV3+.dk">
     <title lang="da">Elysium</title>
     <desc lang="da">'Elysium'. I 2154 lever menneskeheden i to verdener: nogle på jorden, mens de få privilegerede bor på Elysium. Max tager på en mission, der kunne gøre de polariserede verdener mere jævnbyrdige. Instruktør: Neill Blomkamp. Medvirkende: Matt Damon, Jodie Foster, Sharlto Copley, Alice Braga. Tilladt for: 15.</desc>
@@ -8894,7 +8894,7 @@
       <actor>Juan Carlos Gustems</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/n89B7xBnfoEWAjnA76NIONmhhym.jpg" /></programme>
   <programme start="20261221162500 +0000" stop="20261221180500 +0000" channel="kanal5.dk">
     <title lang="da">Storkene</title>
     <desc lang="da">'Storkene'. Storke bringer babyer ud … eller det plejede de i hvert fald at gøre! Nu flyver de kun rundt med pakker for en stor, amerikansk virksomhed, og det gælder også storken, Junior, som går op i sit arbejde og nu har en fed forfremmelse i kikkerten. Men ved en fejl kommer han til at aktivere en babymaskine, og den sødeste lille pige kommer til verden. Problemet er bare, at hun ikke er planlagt, så Junior må få hende afleveret til den rette familie i en fart, inden chefen opdager fejlen! Det fører ham ud på et vildt eventyr, der viser sig at have stor betydning for mere end én familie – og som måske kan bringe storkene tilbage som de retmæssige babybudbringere. Instruktører: Nicholas Stoller, Doug Sweetland. Medvirkende: Andy Samberg, Katie Crown, Kelsey Grammer, Jennifer Aniston. Tilladt for: A.</desc>
@@ -8942,7 +8942,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/4rtRiI5jQVYA1rad8hgqHIh5KMN.jpg" /></programme>
   <programme start="20261221221000 +0000" stop="20261222010500 +0000" channel="kanal5.dk">
     <title lang="da">Mission: Impossible - Ghost Protocol</title>
     <desc lang="da">'Mission: Impossible - Ghost Protocol'. Ingen plan. Ingen støtte. Intet alternativ. Agent Ethan Hunt og hans elitehold må gå under jorden, da et bombeattentat mod Kreml stempler IMF som terrorister. Mens de prøver at rense deres navn, afdækker holdet et komplot, der skal udløse atomkrig. Instruktør: Brad Bird. Medvirkende: Tom Cruise, Jeremy Renner, Simon Pegg, Paula Patton. Tilladt for: 15.</desc>
@@ -9201,7 +9201,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/ouoBjtxF0qaXBsnL7MSZEjDBQgT.jpg" /></programme>
   <programme start="20261222220000 +0000" stop="20261223010000 +0000" channel="kanal5.dk">
     <title lang="da">Mission: Impossible - Rogue Nation</title>
     <desc lang="da">'Mission: Impossible - Rogue Nation'. Ethan Hunt og hans team påtager sig deres hidtil mest umulige mission om at gøre en ende på the Syndicate – en højt kvalificeret international organisation, der er dedikeret til at skabe en ny verdensorden ved hjælp af terroristangreb. Instruktør: Christopher McQuarrie. Medvirkende: Tom Cruise, Rebecca Ferguson, Jeremy Renner, Simon Pegg. Tilladt for: 15.</desc>
@@ -9472,7 +9472,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/zGt6zsY7rBgbNwDOM9JhYQXbpV6.jpg" /></programme>
   <programme start="20261223215500 +0000" stop="20261224012000 +0000" channel="kanal5.dk">
     <title lang="da">Mission: Impossible - Dead Reckoning</title>
     <desc lang="da">'Mission: Impossible - Dead Reckoning'. Mens tiden er ved at løbe fra dem, og der er fjender overalt, kæmper Ethan Hunt og hans IMF-team for at forhindre en uregerlig kunstig intelligens i at overtage verden. Instruktør: Christopher McQuarrie. Medvirkende: Tom Cruise, Hayley Atwell, Ving Rhames, Simon Pegg. Tilladt for: 11.</desc>
@@ -29030,7 +29030,7 @@
       <actor>Matt McFetridge</actor>
     </credits>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/hvNEGnYQRrFWuenI308zal4vZYh.jpg" /></programme>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="nationalgeographic.dk">
     <title lang="da">Romerrigets forsvundne skatte</title>
     <desc lang="da">Sæson: 1. Episode: 3. 'Colosseums hemmeligheder'. Hvordan blev Colosseum - en arena for blodige gladiatorkampe - Romerrigets største symbol? Arkæologer begiver sig ind i Colosseums ruiner og starter for at jage efter spor. Mens holdet går ned i skjulte tunneler og afdækker forsvundne amfiteatre i Toscana og Storbritannien, finder de sandheden om Roms ikoniske Colosseum. Medvirkende: Julian Barratt. Tilladt for: A.</desc>
@@ -56731,7 +56731,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/bmxLNU8qbSAU29sydMltHZnfopX.jpg" /></programme>
   <programme start="20261221003100 +0000" stop="20261221025600 +0000" channel="skyshowtime2.se">
     <title lang="da">Jurassic World: Rebirth</title>
     <desc lang="da">'Jurassic World: Rebirth'. Fem år efter hændelserne i 'Jurassic World: Dominion', har Jordens økosystem vist sig at være uholdbart for dinosaurer. De resterende dinosaurer lever isoleret i tropiske miljøer tæt på ækvator i et klima, som ligner det, de trivedes i før. De tre største arter på land, i havet og i luften bærer i deres DNA på nøglen til en medicin, som kan give menneskeheden mirakuløse, livreddende fordele. Tilladt for: 11.</desc>
@@ -61272,7 +61272,7 @@
       <actor>Kim Roberts</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/6phl8ZwyBse3efJ3pJnH8u3cDDE.jpg" /></programme>
   <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="viasatfamily.dk">
     <title lang="da">Grusomme mig 3</title>
     <desc lang="da">'Grusomme mig 3'. Illumination er skaberne bag Grusomme Mig, Grusomme Mig 2 og Minions, som blev den mest populære animationsfilm i 2015. De er tilbage med historien om Gru, Lucy, deres bedårende døtre -- Margo, Edith og Agnes -- og de velkendte Minions i Grusomme Mig 3. Efter at være blevet fyret fra Anti-Villain League for ikke at udslette Balthazar Bratt, den seneste trussel mod menneskeheden, er Gru i en identitetskrise. Men da en fremmed dukker op for at fortælle Gru, at han har en tvillingebror -- der er desperat efter at følge i sin grusomme brors fodspor -- bliver en tidligere superskurk mindet om, hvor godt det føles at være ond. Instruktører: Kyle Balda, Pierre Coffin, Eric Guillon. Medvirkende: Steve Carell, Kristen Wiig, Trey Parker, Miranda Cosgrove. Tilladt for: A.</desc>
@@ -61434,7 +61434,7 @@
       <actor>Kim Roberts</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/6phl8ZwyBse3efJ3pJnH8u3cDDE.jpg" /></programme>
   <programme start="20261222080000 +0000" stop="20261222100000 +0000" channel="viasatfamily.dk">
     <title lang="da">Grusomme mig 3</title>
     <desc lang="da">'Grusomme mig 3'. Illumination er skaberne bag Grusomme Mig, Grusomme Mig 2 og Minions, som blev den mest populære animationsfilm i 2015. De er tilbage med historien om Gru, Lucy, deres bedårende døtre -- Margo, Edith og Agnes -- og de velkendte Minions i Grusomme Mig 3. Efter at være blevet fyret fra Anti-Villain League for ikke at udslette Balthazar Bratt, den seneste trussel mod menneskeheden, er Gru i en identitetskrise. Men da en fremmed dukker op for at fortælle Gru, at han har en tvillingebror -- der er desperat efter at følge i sin grusomme brors fodspor -- bliver en tidligere superskurk mindet om, hvor godt det føles at være ond. Instruktører: Kyle Balda, Pierre Coffin, Eric Guillon. Medvirkende: Steve Carell, Kristen Wiig, Trey Parker, Miranda Cosgrove. Tilladt for: A.</desc>
@@ -61511,7 +61511,7 @@
       <actor>Axel Adelöw</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/hNIFUkirXMIwKgQeihNTsWbaaAo.jpg" /></programme>
   <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="viasatfamily.dk">
     <title lang="da">Nat på Museet 2</title>
     <desc lang="da">'Nat på Museet 2'. Larry Daley er en tidligere nattevagt på Naturhistorisk Museum, hvor udstillingerne vækkes til live efter mørkets frembud. Men nu bliver Larrys natte-venner trukket tilbage til arkiverne i den smithsonianske institution, og Larry bliver lokket tilbage til en underholdende, altafgørende kamp mod en vred egyptisk farao, som planlægger at overtage magten over hele museet, og verden. Instruktør: Shawn Levy. Medvirkende: Ben Stiller, Owen Wilson, Amy Adams, Hank Azaria. Tilladt for: 7.</desc>
@@ -61673,7 +61673,7 @@
       <actor>Axel Adelöw</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/hNIFUkirXMIwKgQeihNTsWbaaAo.jpg" /></programme>
   <programme start="20261223120000 +0000" stop="20261223140000 +0000" channel="viasatfamily.dk">
     <title lang="da">Teddybjørnens jul</title>
     <desc lang="da">'Teddybjørnens jul'. Julefreden er ved at sænke sig over den lille by, men på det lokale julemarked myldrer det stadig af liv. Marian er ude i et sidste ærinde, da hun får øje på en teddybjørn på øverste hylde i tombolaen. Deres øjne mødes, og hun er helt sikker på, at hun ser en bevægelse. Lever han? Ja! Det er hun helt sikker på. Marian må have teddybjørnen, koste hvad det vil! Teddy, derimod, drømmer om en rig ejer, som kan tage ham med ud i den store verden. Mødet mellem Marian og Teddy bliver starten på en overraskende og eventyrlig rejse. Instruktør: Andrea Eckerbom. Medvirkende: Marte Klerck-Nilssen, John F. Brungot, Vegard Strand Eide, Gunn Tove Grønsberg. Tilladt for: A.</desc>
@@ -61750,7 +61750,7 @@
     <rating system="DK">
       <value>7</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/1RnHLx7LOEIduYTFWRoaIX8EzZr.jpg" /></programme>
   <programme start="20261223194500 +0000" stop="20261223223500 +0000" channel="viasatfamily.dk">
     <title lang="da">The Sound of Music</title>
     <desc lang="da">'The Sound of Music'. Maria er en noget uregerlig ung kvinde, der bliver guvernante for kaptajn von Trapps syv moderløse børn. Børnene er blevet strengt opdraget af deres far, men langsomt vinder Maria dem for sig og lærer dem at synge. Selv den dybfrosne kaptajn lykkes det hende at tø op. Instruktør: Robert Wise. Medvirkende: Julie Andrews, Christopher Plummer, Eleanor Parker, Richard Haydn. Tilladt for: A.</desc>
@@ -66286,7 +66286,7 @@
       <actor>Elliot Kelly</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/yAnnfChz7Y2aCY8GZdYxhUmpXhp.jpg" /></programme>
   <programme start="20261222081000 +0000" stop="20261222083500 +0000" channel="drramasjang.dk">
     <title lang="da">Vilde Kræ IV</title>
     <desc lang="da">Sæson: 4. Episode: 26. 'Kræ fra dybhavet, del 2'. Tegnefilm med spænding, action og masser af vild viden om dyr og natur. Canadisk animationsserie man bliver klog af! Medvirkende: Heather Bambrick, Zachary Bennett, Athena Karkanis, Chris Kratt. Tilladt for: A.</desc>
