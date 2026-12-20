@@ -293,7 +293,7 @@
     <icon src="https://s.c.dk/tvlab/tvicons/prddr-ramasjang_1577861567_logo_large.png" />
     <url>http://www.yousee.dk</url>
   </channel>
-  <channel id="boomerangdk.dk"><display-name>Boomerang.dk</display-name></channel><channel id="cmorestarsdk.dk"><display-name>C More Stars.dk</display-name></channel><channel id="moonbugtdk.dk"><display-name>Moonbug (T).dk</display-name></channel><channel id="oiiidk.dk"><display-name>Oiii.dk</display-name></channel><channel id="playgulddk.dk"><display-name>Play Guld.dk</display-name></channel><channel id="sfkanalendk.dk"><display-name>SF-kanalen.dk</display-name></channel><channel id="skynewsinternationalgbendk.dk"><display-name>Sky News International (GB,EN).dk</display-name></channel><channel id="tv2kosmopoldk.dk"><display-name>TV2 Kosmopol.dk</display-name></channel><channel id="tv4hitsdenmarkdkdadk.dk"><display-name>TV4 Hits Denmark (DK,DA).dk</display-name></channel><channel id="viasatfamilydk.dk"><display-name>Viasat Family.dk</display-name></channel><programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="dr1.dk">
+  <channel id="boomerangdk.dk"><display-name>Boomerang.dk</display-name></channel><channel id="cmorestarsdk.dk"><display-name>C More Stars.dk</display-name></channel><channel id="moonbugtdk.dk"><display-name>Moonbug (T).dk</display-name></channel><channel id="oiiidk.dk"><display-name>Oiii.dk</display-name></channel><channel id="playgulddk.dk"><display-name>Play Guld.dk</display-name></channel><channel id="sfkanalendk.dk"><display-name>SF-kanalen.dk</display-name></channel><channel id="skynewsinternationalgbendk.dk"><display-name>Sky News International (GB,EN).dk</display-name></channel><channel id="tv4hitsdenmarkdkdadk.dk"><display-name>TV4 Hits Denmark (DK,DA).dk</display-name></channel><programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="dr1.dk">
     <title lang="da">Udsendelsesophør</title>
     <desc lang="da">Sæson: 2022. 'Udsendelsesophør'. Udsendelsesophør. Tilladt for: A.</desc>
     <category lang="da">Ukendt</category>
@@ -797,7 +797,7 @@
   </programme>
   <programme start="20261221222000 +0000" stop="20261222001000 +0000" channel="dr1.dk">
     <title lang="da">The Bourne Identity</title>
-    <desc lang="da">'The Bourne Identity'. En mand fuld af kugler fiskes op af Middelhavet. Han husker intet og ved ikke, hvem han selv er. Hvorfor har nogen forsøgt at myrde ham? Et nummer på en bankkonto i Schweiz sætter ham på sporet og giver ham navnet Jason Bourne. En flot tysk pige på farten giver ham en hånd, da det kniber. Og det kniber vildt meget. En supereffektiv og vidt forgrenet organisation har Jason Bourne øverst på dødslisten. Instruktør: Doug Liman. Medvirkende: Franka Potente, Matt Damon, Chris Cooper, Clive Owen. Tilladt for: 11.</desc>
+    <desc lang="da">'The Bourne Identity'. En mand fuld af kugler fiskes op af Middelhavet. Han husker intet og ved ikke, hvem han selv er. Hvorfor har nogen forsøgt at myrde ham? Et nummer på en bankkonto i Schweiz sætter ham på sporet og giver ham navnet Jason Bourne. En flot tysk pige på farten giver ham en hånd, da det kniber. Og det kniber vildt meget. En supereffektiv og vidt forgrenet organisation har Jason Bourne øverst på dødslisten. Instruktør: Doug Liman. Medvirkende: Franka Potente, Matt Damon, Chris Cooper, Clive Owen. Tilladt for: 15.</desc>
     <credits>
       <director>Doug Liman</director>
       <actor>Franka Potente</actor>
@@ -813,7 +813,7 @@
     </credits>
     <category lang="da">Film</category>
     <rating system="DK">
-      <value>11</value>
+      <value>15</value>
     </rating>
   </programme>
   <programme start="20261222001000 +0000" stop="20261222014000 +0000" channel="dr1.dk">
@@ -1104,7 +1104,7 @@
   </programme>
   <programme start="20261222225500 +0000" stop="20261223003600 +0000" channel="dr1.dk">
     <title lang="da">The Bourne Supremacy</title>
-    <desc lang="da">'The Bourne Supremacy'. Amerikansk actionthriller fra 2004. Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. Efter to år i skjul sammen med sin kæreste Marie må den handlekraftige eks-agent igen i ilden. Hans skjulested er blevet afsløret. Stærke kræfter stræber ham efter livet, men de skulle have ladt ham være i fred. For denne gang går Jason Bourne til modangreb. Medvirkende: Matt Damon, Franka Potente, Joan Allen m.fl. Instruktion: Paul Greengrass. Instruktør: Paul Greengrass. Medvirkende: Matt Damon, Franka Potente, Joan Allen, Brian Cox. Tilladt for: 11.</desc>
+    <desc lang="da">'The Bourne Supremacy'. Amerikansk actionthriller fra 2004. Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. Efter to år i skjul sammen med sin kæreste Marie må den handlekraftige eks-agent igen i ilden. Hans skjulested er blevet afsløret. Stærke kræfter stræber ham efter livet, men de skulle have ladt ham være i fred. For denne gang går Jason Bourne til modangreb. Medvirkende: Matt Damon, Franka Potente, Joan Allen m.fl. Instruktion: Paul Greengrass. Instruktør: Paul Greengrass. Medvirkende: Matt Damon, Franka Potente, Joan Allen, Brian Cox. Tilladt for: 15.</desc>
     <credits>
       <director>Paul Greengrass</director>
       <actor>Matt Damon</actor>
@@ -1120,7 +1120,7 @@
     </credits>
     <category lang="da">Film</category>
     <rating system="DK">
-      <value>11</value>
+      <value>15</value>
     </rating>
   </programme>
   <programme start="20261223003600 +0000" stop="20261223021000 +0000" channel="dr1.dk">
@@ -1385,7 +1385,7 @@
     </programme>
   <programme start="20261223222500 +0000" stop="20261224001000 +0000" channel="dr1.dk">
     <title lang="da">The Bourne Ultimatum</title>
-    <desc lang="da">'The Bourne Ultimatum'. Amerikansk actionthriller fra 2007. Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. Han lever i skjul, indtil en avis begynder at skrive om ham. Snart hvisler kuglerne igen om ørerne på Bourne. Hans hukommelse er stadig fuld af sorte huller, men det står klart for den handlekraftige eks-agent, at han må finde ud af, hvem han er, hvis han skal have en chance for at overleve. Medvirkende: Matt Damon, Julia Stiles, Joan Allen m.fl. Instruktion: Paul Greengrass. Instruktør: Paul Greengrass. Medvirkende: Matt Damon, Edgar Ramírez, Joan Allen, Julia Stiles. Tilladt for: 11.</desc>
+    <desc lang="da">'The Bourne Ultimatum'. Amerikansk actionthriller fra 2007. Jason Bourne er tidligere CIA-snigmorder med hukommelsestab og farlige fjender. Han lever i skjul, indtil en avis begynder at skrive om ham. Snart hvisler kuglerne igen om ørerne på Bourne. Hans hukommelse er stadig fuld af sorte huller, men det står klart for den handlekraftige eks-agent, at han må finde ud af, hvem han er, hvis han skal have en chance for at overleve. Medvirkende: Matt Damon, Julia Stiles, Joan Allen m.fl. Instruktion: Paul Greengrass. Instruktør: Paul Greengrass. Medvirkende: Matt Damon, Edgar Ramírez, Joan Allen, Julia Stiles. Tilladt for: 15.</desc>
     <credits>
       <director>Paul Greengrass</director>
       <actor>Matt Damon</actor>
@@ -1401,7 +1401,7 @@
     </credits>
     <category lang="da">Film</category>
     <rating system="DK">
-      <value>11</value>
+      <value>15</value>
     </rating>
   </programme>
   <programme start="20261224001000 +0000" stop="20261224014500 +0000" channel="dr1.dk">
@@ -1556,7 +1556,7 @@
   <icon src="https://image.tmdb.org/t/p/w1280/4QTiNyJfTKTo28551yG5AhWx5TT.jpg" /></programme>
   <programme start="20261220143000 +0000" stop="20261220162000 +0000" channel="dr2.dk">
     <title lang="da">E.T.</title>
-    <desc lang="da">'E.T.'. Amerikansk adventuredrama fra 1982. (E.T. the Extra Terrestrial) Tiårige Elliot opdager et lille rumvæsen, som er blevet efterladt på Jorden ved et uheld. Elliot tager sig kærligt af væsnet, som han kalder E.T., og de to udvikler et varmt venskab. Men snart viser E.T. tegn på svækkelse, og det går op for Elliot, at E.T. ikke kan tåle at opholde sig på Jorden. Nu sætter Elliot alt ind på at få E.T. tilbage til sin hjemplanet. Men det er ikke ligefrem nogen let opgave. Medvirkende: Henry Thomas, Robert MacNaughton, Drew Barrymore m.fl. Instruktion: Steven Spielberg. Instruktør: Steven Spielberg. Medvirkende: Henry Thomas, Drew Barrymore, Peter Coyote, Dee Wallace. Tilladt for: A.</desc>
+    <desc lang="da">'E.T.'. Amerikansk adventuredrama fra 1982. (E.T. the Extra Terrestrial) Tiårige Elliot opdager et lille rumvæsen, som er blevet efterladt på Jorden ved et uheld. Elliot tager sig kærligt af væsnet, som han kalder E.T., og de to udvikler et varmt venskab. Men snart viser E.T. tegn på svækkelse, og det går op for Elliot, at E.T. ikke kan tåle at opholde sig på Jorden. Nu sætter Elliot alt ind på at få E.T. tilbage til sin hjemplanet. Men det er ikke ligefrem nogen let opgave. Medvirkende: Henry Thomas, Robert MacNaughton, Drew Barrymore m.fl. Instruktion: Steven Spielberg. Instruktør: Steven Spielberg. Medvirkende: Henry Thomas, Drew Barrymore, Peter Coyote, Dee Wallace. Tilladt for: 7.</desc>
     <credits>
       <director>Steven Spielberg</director>
       <actor>Henry Thomas</actor>
@@ -1571,7 +1571,10 @@
       <actor>David M. O'Dell</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <rating system="DK">
+      <value>7</value>
+    </rating>
+  </programme>
   <programme start="20261220162000 +0000" stop="20261220171000 +0000" channel="dr2.dk">
     <title lang="da">En by i provinsen</title>
     <sub-title lang="da">(10:17) Kun Mennesker</sub-title>
@@ -2463,12 +2466,12 @@
     </programme>
   <programme start="20261220140500 +0000" stop="20261220145500 +0000" channel="tv2.dk">
     <title lang="da">EM håndbold: Norge-Ungarn, bronzekamp</title>
-    <desc lang="da">Sæson: 2026. Episode: 106. 'Norge-Ungarn, bronzekamp'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. Episode: 6. 'Norge-Ungarn, bronzekamp'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
   <programme start="20261220145500 +0000" stop="20261220160000 +0000" channel="tv2.dk">
     <title lang="da">EM håndbold: Norge-Ungarn, bronzekamp</title>
-    <desc lang="da">Sæson: 2026. Episode: 106. 'Norge-Ungarn, bronzekamp'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. Episode: 6. 'Norge-Ungarn, bronzekamp'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
   <programme start="20261220160000 +0000" stop="20261220165000 +0000" channel="tv2.dk">
@@ -2478,12 +2481,12 @@
     </programme>
   <programme start="20261220165000 +0000" stop="20261220174000 +0000" channel="tv2.dk">
     <title lang="da">EM håndbold: Frankrig-Tyskland ,finale</title>
-    <desc lang="da">Sæson: 2026. Episode: 107. 'Frankrig-Tyskland ,finale'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. Episode: 7. 'Frankrig-Tyskland ,finale'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
   <programme start="20261220174000 +0000" stop="20261220183500 +0000" channel="tv2.dk">
     <title lang="da">EM håndbold: Frankrig-Tyskland ,finale</title>
-    <desc lang="da">Sæson: 2026. Episode: 107. 'Frankrig-Tyskland ,finale'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. Episode: 7. 'Frankrig-Tyskland ,finale'. Er du bidt af en gal harpiksbold og hurtigt stregspil? Så er der håndboldfest for dig! EM i kvindehåndbold er klar til at levere drama, passion og håndbold i topklasse, når Europas bedste hold kæmper om medaljer i Polen, Rumænien, Slovakiet, Tjekkiet og Tyrkiet. Glæd dig til høj intensitet i spændende kampe, hvor alt bliver sat ind i jagten på medaljer og hæder. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
   <programme start="20261220183500 +0000" stop="20261220200000 +0000" channel="tv2.dk">
@@ -2823,7 +2826,7 @@
     <icon src="https://image.tmdb.org/t/p/w1280/b7JQodvn0k0UyTw0WQiVZO8EkUd.jpg" /></programme>
   <programme start="20261222133000 +0000" stop="20261222151500 +0000" channel="tv2.dk">
     <title lang="da">Frost</title>
-    <desc lang="da">'Frost'. Som barn opdager prinsesse Elsa, at hun kan skabe is og sne – en kraft, hun ikke kan kontrollere. Da hun ved et uheld skader sin søster Anna, vokser frygten. Under sin kroning går det helt galt: Elsa afslører sine evner og kaster landet ud i evig vinter. Hun flygter, men Anna nægter at give op. Sammen med Kristoffer, rensdyret Sven og den charmerende snemand Olaf begiver hun sig ud på en farefuld rejse gennem kulde, magi og trolddom for at redde kongeriget - og sin søster. Instruktører: Chris Buck, Jennifer Lee. Medvirkende: Kristen Bell, Idina Menzel, Jonathan Groff, Josh Gad. Tilladt for: 7.</desc>
+    <desc lang="da">'Frost'. Som barn opdager prinsesse Elsa, at hun kan skabe is og sne – en kraft, hun ikke kan kontrollere. Da hun ved et uheld skader sin søster Anna, vokser frygten. Under sin kroning går det helt galt: Elsa afslører sine evner og kaster landet ud i evig vinter. Hun flygter, men Anna nægter at give op. Sammen med Kristoffer, rensdyret Sven og den charmerende snemand Olaf begiver hun sig ud på en farefuld rejse gennem kulde, magi og trolddom for at redde kongeriget - og sin søster. Instruktører: Chris Buck, Jennifer Lee. Medvirkende: Kristen Bell, Idina Menzel, Jonathan Groff, Josh Gad. Tilladt for: A.</desc>
     <credits>
       <director>Chris Buck</director>
       <director>Jennifer Lee</director>
@@ -2839,10 +2842,7 @@
       <actor>Maia Wilson</actor>
     </credits>
     <category lang="da">Børn</category>
-    <rating system="DK">
-      <value>7</value>
-    </rating>
-  <icon src="https://image.tmdb.org/t/p/w1280/6VaN5VDtgHdT18HDHVcNWTTAVde.jpg" /></programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/6VaN5VDtgHdT18HDHVcNWTTAVde.jpg" /></programme>
   <programme start="20261222151500 +0000" stop="20261222155000 +0000" channel="tv2.dk">
     <title lang="da">Ludvig og Julemanden</title>
     <sub-title lang="da">(22)</sub-title>
@@ -2909,7 +2909,7 @@
   </programme>
   <programme start="20261222193000 +0000" stop="20261222212000 +0000" channel="tv2.dk">
     <title lang="da">Alene hjemme</title>
-    <desc lang="da">'Alene hjemme'. Lille Kevins (Macaulay Culkin) forældre tager på juleferie til Paris, og i flyet går det op for dem, at de har glemt deres stakkels tiårige søn derhjemme. Men Kevin nyder dog at have det hele for sig selv, køleskabet står til hans fulde disposition, og han kan se lige så meget forbudt-for-børn-fjernsyn, han lyster. Julefreden bliver dog grundigt forstyrret af indbrudstyvene Harry (Joe Pesci) og Marv (Daniel Stern), men Kevin er indstillet på at give dem kamp til stregen og udtænker de mest fantasifulde måder at forsvare hjemmet på! Instruktør: Chris Columbus. Medvirkende: Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard. Tilladt for: 11.</desc>
+    <desc lang="da">'Alene hjemme'. Lille Kevins (Macaulay Culkin) forældre tager på juleferie til Paris, og i flyet går det op for dem, at de har glemt deres stakkels tiårige søn derhjemme. Men Kevin nyder dog at have det hele for sig selv, køleskabet står til hans fulde disposition, og han kan se lige så meget forbudt-for-børn-fjernsyn, han lyster. Julefreden bliver dog grundigt forstyrret af indbrudstyvene Harry (Joe Pesci) og Marv (Daniel Stern), men Kevin er indstillet på at give dem kamp til stregen og udtænker de mest fantasifulde måder at forsvare hjemmet på! Instruktør: Chris Columbus. Medvirkende: Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard. Tilladt for: A.</desc>
     <credits>
       <director>Chris Columbus</director>
       <actor>Macaulay Culkin</actor>
@@ -2924,10 +2924,7 @@
       <actor>Hillary Wolf</actor>
     </credits>
     <category lang="da">Film</category>
-    <rating system="DK">
-      <value>11</value>
-    </rating>
-  <icon src="https://image.tmdb.org/t/p/w1280/3aP4YrCwgev23WM6Pq1iHFDA3ir.jpg" /></programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/3aP4YrCwgev23WM6Pq1iHFDA3ir.jpg" /></programme>
   <programme start="20261222212000 +0000" stop="20261222232000 +0000" channel="tv2.dk">
     <title lang="da">Bossen og bumsen</title>
     <desc lang="da">'Bossen og bumsen'. For at få afgjort hvorvidt det er arv eller miljø, der skaber en god forretningsmand, indgår de to ældre rigmænd Randolph og Mortimer (Ralph Bellamy og Don Ameche) et væddemål. De fyrer deres aristokratiske direktør Louis Winthorpe III (Dan Aykroyd) - og ansætter i hans sted den hjemløse bums Billy Ray Valentine (Eddie Murphy)! Billy er en hurtigsnakkende plattenslager, der selvfølgelig er lykkelig for sin bratte opstigning fra rendestenen til samfundets top, men da han opdager baggrunden for sit nye liv, føler han sig manipuleret med. Nu opsøger han Louis og sammen planlægger de hævn. Instruktør: John Landis. Medvirkende: Eddie Murphy, Dan Aykroyd, Ralph Bellamy, Don Ameche. Tilladt for: 11.</desc>
@@ -10713,7 +10710,7 @@
   <icon src="https://image.tmdb.org/t/p/w1280/fDAZ9z7B4ukQoMX3yMqIFctHY5O.jpg" /></programme>
   <programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="6eren.dk">
     <title lang="da">Daddy's Home 2</title>
-    <desc lang="da">'Daddy's Home 2'. Brad og Dusty har helt styr på den fælles opdragelse, men deres idylliske tilværelse afbrydes, da deres fædre kommer på besøg – én er machomand, og den anden mere blød. Instruktør: Sean Anders. Medvirkende: Will Ferrell, Mark Wahlberg, Mel Gibson, John Lithgow. Tilladt for: 11.</desc>
+    <desc lang="da">'Daddy's Home 2'. Brad og Dusty har helt styr på den fælles opdragelse, men deres idylliske tilværelse afbrydes, da deres fædre kommer på besøg – én er machomand, og den anden mere blød. Instruktør: Sean Anders. Medvirkende: Will Ferrell, Mark Wahlberg, Mel Gibson, John Lithgow. Tilladt for: 7.</desc>
     <credits>
       <director>Sean Anders</director>
       <actor>Will Ferrell</actor>
@@ -10729,7 +10726,7 @@
     </credits>
     <category lang="da">Film</category>
     <rating system="DK">
-      <value>11</value>
+      <value>7</value>
     </rating>
   </programme>
   <programme start="20261220221000 +0000" stop="20261221001000 +0000" channel="6eren.dk">
@@ -43167,14 +43164,14 @@
     <desc lang="da">Sæson: 2026. '22.12.2026 06:00.'. Mænd Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222063000 +0000" stop="20261222075500 +0000" channel="eurosport2.dk">
+  <programme start="20261222063000 +0000" stop="20261222080000 +0000" channel="eurosport2.dk">
     <title lang="da">Cykling: Flandern Rundt (k)</title>
     <desc lang="da">Sæson: 2026. '22.12.2026 07:30.'. Kvinder Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222075500 +0000" stop="20261222085500 +0000" channel="eurosport2.dk">
+  <programme start="20261222080000 +0000" stop="20261222085500 +0000" channel="eurosport2.dk">
     <title lang="da">Trail: GT World Series - Season review</title>
-    <desc lang="da">Sæson: 2026. '22.12.2026 08:55.'. Se med direkte fra GT World Series i Trail. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '22.12.2026 09:00.'. Se med direkte fra GT World Series i Trail. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
   <programme start="20261222085500 +0000" stop="20261222100500 +0000" channel="eurosport2.dk">
@@ -43182,67 +43179,67 @@
     <desc lang="da">Sæson: 2026. '22.12.2026 09:55.'. Udsendelse af programmet - Motorsport: Endurance - VM. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222100500 +0000" stop="20261222120500 +0000" channel="eurosport2.dk">
+  <programme start="20261222100500 +0000" stop="20261222121000 +0000" channel="eurosport2.dk">
     <title lang="da">Atletik: Commonwealth Games - Glasgow</title>
     <desc lang="da">Sæson: 2026. '22.12.2026 11:05.'. Udsendelse af programmet - Atletik: Commonwealth Games - Glasgow. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222120500 +0000" stop="20261222140500 +0000" channel="eurosport2.dk">
+  <programme start="20261222121000 +0000" stop="20261222141000 +0000" channel="eurosport2.dk">
     <title lang="da">Tennis: Australian Open - finale, single (k)</title>
     <desc lang="da">Sæson: 2026. '22.12.2026 13:00.'. Kvinder Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222140500 +0000" stop="20261222160500 +0000" channel="eurosport2.dk">
+  <programme start="20261222141000 +0000" stop="20261222161000 +0000" channel="eurosport2.dk">
     <title lang="da">Tennis: Australian Open - finale, single (m)</title>
     <desc lang="da">Sæson: 2026. '22.12.2026 15:15.'. Kvinder Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222160500 +0000" stop="20261222175000 +0000" channel="eurosport2.dk">
+  <programme start="20261222161000 +0000" stop="20261222175500 +0000" channel="eurosport2.dk">
     <title lang="da">Basketball: NBA - Cleveland Cavaliers-New York Knicks</title>
     <desc lang="da">Sæson: 2026. 'Basketball: NBA - Cleveland Cavaliers-New York Knicks'. Cleveland Cavaliers møder New York Knicks i NBA. Kampen spilles på Cleveland Cavalierss hjemmebane i Rocket Arena. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222175000 +0000" stop="20261222182000 +0000" channel="eurosport2.dk">
+  <programme start="20261222175500 +0000" stop="20261222183000 +0000" channel="eurosport2.dk">
     <title lang="da">Triathlon: T100 World Tour - Dubai (m)</title>
-    <desc lang="da">Sæson: 2026. '22.12.2026 18:50.'. Mænd Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '22.12.2026 18:55.'. Mænd Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222182000 +0000" stop="20261222195000 +0000" channel="eurosport2.dk">
+  <programme start="20261222183000 +0000" stop="20261222200000 +0000" channel="eurosport2.dk">
     <title lang="da">Cykling: Paris-Roubaix (m)</title>
-    <desc lang="da">Sæson: 2026. '22.12.2026 19:20.'. Mænd Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '22.12.2026 19:30.'. Mænd Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222195000 +0000" stop="20261222215000 +0000" channel="eurosport2.dk">
+  <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="eurosport2.dk">
     <title lang="da">Snooker: World Grand Prix - finale</title>
-    <desc lang="da">Sæson: 2026. '22.12.2026 20:50.'. Udsendelse af programmet - Snooker World Grand Prix. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '22.12.2026 21:00.'. Udsendelse af programmet - Snooker World Grand Prix. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222215000 +0000" stop="20261222232000 +0000" channel="eurosport2.dk">
+  <programme start="20261222220000 +0000" stop="20261222233500 +0000" channel="eurosport2.dk">
     <title lang="da">Cykling: Flandern Rundt (m)</title>
-    <desc lang="da">Sæson: 2026. '22.12.2026 22:50.'. Mænd Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '22.12.2026 23:00.'. Mænd Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261222232000 +0000" stop="20261223005000 +0000" channel="eurosport2.dk">
+  <programme start="20261222233500 +0000" stop="20261223003500 +0000" channel="eurosport2.dk">
     <title lang="da">Cykling: Flandern Rundt (k)</title>
-    <desc lang="da">Sæson: 2026. '23.12.2026 00:20.'. Kvinder Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '23.12.2026 00:35.'. Kvinder Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261223005000 +0000" stop="20261223023000 +0000" channel="eurosport2.dk">
+  <programme start="20261223003500 +0000" stop="20261223022500 +0000" channel="eurosport2.dk">
     <title lang="da">Basketball: NBA - Cleveland Cavaliers-New York Knicks</title>
     <desc lang="da">Sæson: 2026. 'Basketball: NBA - Cleveland Cavaliers-New York Knicks'. Cleveland Cavaliers møder New York Knicks i NBA. Kampen spilles på Cleveland Cavalierss hjemmebane i Rocket Arena. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261223023000 +0000" stop="20261223033000 +0000" channel="eurosport2.dk">
-    <title lang="da">Trail: GT World Series - Season review</title>
-    <desc lang="da">Sæson: 2026. '23.12.2026 03:30.'. Se med direkte fra GT World Series i Trail. Tilladt for: A.</desc>
+  <programme start="20261223022500 +0000" stop="20261223032500 +0000" channel="eurosport2.dk">
+    <title lang="da">Mountainbike: Diggers and Dreamers Darkfest Mountain Bike Festival</title>
+    <desc lang="da">'23.12.2026 03:25.'. Oplev, hvad der foregår bag kulisserne ved Darkfest – en freeride-mountainbikefestival i Stellenbosch i Sydafrika. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261223033000 +0000" stop="20261223043000 +0000" channel="eurosport2.dk">
+  <programme start="20261223032500 +0000" stop="20261223042500 +0000" channel="eurosport2.dk">
     <title lang="da">Mountain Bike: World Cup - Leogang (k)</title>
-    <desc lang="da">Sæson: 2026. '23.12.2026 04:30.'. Kvinder Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 2026. '23.12.2026 04:25.'. Kvinder Tilladt for: A.</desc>
     <category lang="da">Sport</category>
     </programme>
-  <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="eurosport2.dk">
+  <programme start="20261223042500 +0000" stop="20261223050000 +0000" channel="eurosport2.dk">
     <title lang="da">Basketball: NBA - Toronto Raptors-Houston Rockets</title>
     <desc lang="da">Sæson: 2026. 'Basketball: NBA - Toronto Raptors-Houston Rockets'. Toronto Raptors møder Houston Rockets i NBA. Kampen spilles på Toronto Raptorss hjemmebane i Scotiabank Arena. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
@@ -47320,9 +47317,12 @@
   </programme>
   <programme start="20261221015000 +0000" stop="20261221035000 +0000" channel="viasatfilmpremiere.dk">
     <title lang="da">A Working Man</title>
-    <desc lang="da">'A Working Man'. Levon Cade har lagt en hæderfuld militærkarriere som elitesoldat bag sig for at leve et stille liv som bygningsarbejder. Men da hans chefs datter – som han betragter som familie – bliver bortført af menneskehandlere, tvinges han ud på en jagt, der afslører en verden af korruption langt ud over, hvad han havde forestillet sig. Jason Statham, Michael Peña og David Harbour medvirker. Filmen er instrueret af David Ayer, manuskriptet af Sylvester Stallone og Ayer er baseret på bogen “Levon’s Trade” af Chuck Dixon. Tilladt for: A.</desc>
+    <desc lang="da">'A Working Man'. Levon Cade har lagt en hæderfuld militærkarriere som elitesoldat bag sig for at leve et stille liv som bygningsarbejder. Men da hans chefs datter – som han betragter som familie – bliver bortført af menneskehandlere, tvinges han ud på en jagt, der afslører en verden af korruption langt ud over, hvad han havde forestillet sig. Jason Statham, Michael Peña og David Harbour medvirker. Filmen er instrueret af David Ayer, manuskriptet af Sylvester Stallone og Ayer er baseret på bogen “Levon’s Trade” af Chuck Dixon. Tilladt for: 15.</desc>
     <category lang="da">Film</category>
-    </programme>
+    <rating system="DK">
+      <value>15</value>
+    </rating>
+  </programme>
   <programme start="20261221035000 +0000" stop="20261221060000 +0000" channel="viasatfilmpremiere.dk">
     <title lang="da">Roofman</title>
     <desc lang="da">'Roofman'. Baseret på den utrolige, sande historie om Jeffrey Manchester. Efter at være flygtet fra fængslet, skjuler Jeff sig i en Toys "R" Us i seks måneder, mens han planlægger sit næste træk. Da han forelsker sig i Leigh, en fraskilt alenemor, begynder hans dobbeltliv at gå i opløsning, hvilket sætter gang i en fængslende og spændende katten efter musen leg, mens hans fortid haler ind på ham. Tilladt for: 15.</desc>
@@ -60005,7 +60005,7 @@
   </programme>
   <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="viasataction.dk">
     <title lang="da">Jumanji: Welcome to the Jungle</title>
-    <desc lang="da">'Jumanji: Welcome to the Jungle'. Fire teenagere finder en gammel konsol og bliver hevet ind i et magisk spil. For at vinde må de finde ud af, hvad Alan Parrish efterlod for 20 år siden - ellers vil de være fanget i spillet for evigt. Instruktør: Jake Kasdan. Medvirkende: Dwayne Johnson, Karen Gillan, Kevin Hart, Jack Black. Tilladt for: A.</desc>
+    <desc lang="da">'Jumanji: Welcome to the Jungle'. Fire teenagere finder en gammel konsol og bliver hevet ind i et magisk spil. For at vinde må de finde ud af, hvad Alan Parrish efterlod for 20 år siden - ellers vil de være fanget i spillet for evigt. Instruktør: Jake Kasdan. Medvirkende: Dwayne Johnson, Karen Gillan, Kevin Hart, Jack Black. Tilladt for: 11.</desc>
     <credits>
       <director>Jake Kasdan</director>
       <actor>Dwayne Johnson</actor>
@@ -60020,7 +60020,10 @@
       <actor>Madison Iseman</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <rating system="DK">
+      <value>11</value>
+    </rating>
+  </programme>
   <programme start="20261220090000 +0000" stop="20261220103000 +0000" channel="viasataction.dk">
     <title lang="da">Den skyldige</title>
     <desc lang="da">'Den skyldige'. Politibetjenten Asger Holm besvarer et 112-opkald fra en kidnappet kvinde. Da forbindelsen pludselig bliver afbrudt, starter en nervepirrende jagt på kvinden og hendes kidnapper. Med telefonen som eneste redskab kæmper Asger imod tiden for at redde kvinden. Men snart viser det sig, at forbrydelsen er større, end Asger først troede og hans egen situation er ved at få sagen yderligere ud af kontrol. Instruktør: Gustav Möller. Medvirkende: Jakob Cedergren, Jessica Dinnage, Omar Shargawi, Johan Gotthardt Olsen. Tilladt for: 15.</desc>
@@ -61055,7 +61058,7 @@
     </programme>
   <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="viasatfamily.dk">
     <title lang="da">Grinchen - julen er stjålet</title>
-    <desc lang="da">'Grinchen - julen er stjålet'. Så er det med at være artig! Han er grøn, han er gnaven, og han hader julen! Grinchen er et grønt, behåret væsen, som er godt og grundigt mopset og bor i en hule i et bjerg med udsigt over den lille by Hvemstrup. Alle Hvem'erne i Hvemstrup har travlt med at forberede sig på julen, men Grinchen beslutter at sætte en stopper for alt juleriet én gang for alle, så han stjæler alle gaverne og al juleudsmykningen selveste juleaften ... blot for endelig at indse, at ægte julestemning handler om meget mere end pynt og legetøj. Den hylende morsomme Jim Carrey bringer på spektakulær vis Grinchen til live i denne fortryllende realfilmskomedie, der er baseret på den vidunderligt sære og elskede bog "Dr. Seuss' How the Grinch Stole Christmas". Instruktør: Ron Howard. Medvirkende: Jim Carrey, Taylor Momsen, Kelley, Jeffrey Tambor. Tilladt for: A.</desc>
+    <desc lang="da">'Grinchen - julen er stjålet'. Så er det med at være artig! Han er grøn, han er gnaven, og han hader julen! Grinchen er et grønt, behåret væsen, som er godt og grundigt mopset og bor i en hule i et bjerg med udsigt over den lille by Hvemstrup. Alle Hvem'erne i Hvemstrup har travlt med at forberede sig på julen, men Grinchen beslutter at sætte en stopper for alt juleriet én gang for alle, så han stjæler alle gaverne og al juleudsmykningen selveste juleaften ... blot for endelig at indse, at ægte julestemning handler om meget mere end pynt og legetøj. Den hylende morsomme Jim Carrey bringer på spektakulær vis Grinchen til live i denne fortryllende realfilmskomedie, der er baseret på den vidunderligt sære og elskede bog "Dr. Seuss' How the Grinch Stole Christmas". Instruktør: Ron Howard. Medvirkende: Jim Carrey, Taylor Momsen, Kelley, Jeffrey Tambor. Tilladt for: 7.</desc>
     <credits>
       <director>Ron Howard</director>
       <actor>Jim Carrey</actor>
@@ -61070,7 +61073,10 @@
       <actor>Mindy Sterling</actor>
     </credits>
     <category lang="da">Film</category>
-    <icon src="https://image.tmdb.org/t/p/w1280/yXbDfZKV49Htw01H9RGddoRwIiF.jpg" /></programme>
+    <rating system="DK">
+      <value>7</value>
+    </rating>
+  <icon src="https://image.tmdb.org/t/p/w1280/yXbDfZKV49Htw01H9RGddoRwIiF.jpg" /></programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="viasatfamily.dk">
     <title lang="da">Svaneprinsessen: Et Kongeligt Bryllup</title>
     <desc lang="da">'Svaneprinsessen: Et Kongeligt Bryllup'. Prinsesse Odette og Prins Derek skal til bryllup hos prinsesse Mei og hendes elskede Chen. Men onde kræfter står på spil, bryllupsplanerne forpurres, og ægte kærlighed består gennem modgang. Instruktør: Richard Rich. Medvirkende: Nina Herzog, Yuri Lowenthal, Joseph Medrano, Christine Lakin. Tilladt for: A.</desc>
@@ -61132,7 +61138,7 @@
   </programme>
   <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="viasatfamily.dk">
     <title lang="da">Last Christmas</title>
-    <desc lang="da">'Last Christmas'. Fra instruktøren Paul Feig (Bridesmaids) og den Oscar ® -belønnede forfatter Emma Thompson (Bridget Jones's Baby) kommer her en romantisk komedie inspireret af George Michaels uforglemmelige musik. Emilia Clarke (Game of Thrones) spiller Kate, der arbejder som nisse i en julebutik året rundt. Kate er ramt af uheld og dårlige beslutninger, indtil hun møder den søde, mystiske Tom, der udfordrer hendes kyniske syn på verden. Det ser ud til, at intet kan holde dette umage par sammen, men nogle gange skal man følge sit hjerte... og tro på det. Instruktør: Paul Feig. Medvirkende: Madison Ingoldsby, Emma Thompson, Boris Isakovic, Lucy Miller. Tilladt for: A.</desc>
+    <desc lang="da">'Last Christmas'. Fra instruktøren Paul Feig (Bridesmaids) og den Oscar ® -belønnede forfatter Emma Thompson (Bridget Jones's Baby) kommer her en romantisk komedie inspireret af George Michaels uforglemmelige musik. Emilia Clarke (Game of Thrones) spiller Kate, der arbejder som nisse i en julebutik året rundt. Kate er ramt af uheld og dårlige beslutninger, indtil hun møder den søde, mystiske Tom, der udfordrer hendes kyniske syn på verden. Det ser ud til, at intet kan holde dette umage par sammen, men nogle gange skal man følge sit hjerte... og tro på det. Instruktør: Paul Feig. Medvirkende: Madison Ingoldsby, Emma Thompson, Boris Isakovic, Lucy Miller. Tilladt for: 7.</desc>
     <credits>
       <director>Paul Feig</director>
       <actor>Madison Ingoldsby</actor>
@@ -61147,7 +61153,10 @@
       <actor>Bilal Zafar</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <rating system="DK">
+      <value>7</value>
+    </rating>
+  </programme>
   <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="viasatfamily.dk">
     <title lang="da">Dear Santa</title>
     <desc lang="da">'Dear Santa'. En ordblind dreng sender sin ønskeseddel til julemanden, men en lille stavefejl gør, at listen havner hos Satan i stedet, som dukker op for at for at skabe kaos under højtiden. Instruktør: Bobby Farrelly. Medvirkende: Jack Black, Keegan-Michael Key, Brianne Howey, Post Malone. Tilladt for: A.</desc>
@@ -61186,7 +61195,7 @@
     </programme>
   <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="viasatfamily.dk">
     <title lang="da">Boss baby - det bli'r i familien</title>
-    <desc lang="da">'Boss baby - det bli'r i familien'. Templeton-brødrene Tim og hans babyboss-lillebror, er blevet voksne og gledet fra hinanden. Tim er en gift, hjemmegående far, og Ted er direktør i et stort selskab. Men en ny babyboss med en banebrydende tilgang og holdning til, at "alt er muligt", kommer til at føre dem sammen igen... og inspirere til en ny familievirksomhed. Instruktør: Tom McGrath. Medvirkende: Alec Baldwin, James Marsden, Amy Sedaris, Ariana Greenblatt. Tilladt for: A.</desc>
+    <desc lang="da">'Boss baby - det bli'r i familien'. Templeton-brødrene Tim og hans babyboss-lillebror, er blevet voksne og gledet fra hinanden. Tim er en gift, hjemmegående far, og Ted er direktør i et stort selskab. Men en ny babyboss med en banebrydende tilgang og holdning til, at "alt er muligt", kommer til at føre dem sammen igen... og inspirere til en ny familievirksomhed. Instruktør: Tom McGrath. Medvirkende: Alec Baldwin, James Marsden, Amy Sedaris, Ariana Greenblatt. Tilladt for: 7.</desc>
     <credits>
       <director>Tom McGrath</director>
       <actor>Alec Baldwin</actor>
@@ -61201,7 +61210,10 @@
       <actor>Raphael Alejandro</actor>
     </credits>
     <category lang="da">Børn</category>
-    <icon src="https://image.tmdb.org/t/p/w1280/lhC7SCtYEyRJImBA8uQ5ft3KoCO.jpg" /></programme>
+    <rating system="DK">
+      <value>7</value>
+    </rating>
+  <icon src="https://image.tmdb.org/t/p/w1280/lhC7SCtYEyRJImBA8uQ5ft3KoCO.jpg" /></programme>
   <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="viasatfamily.dk">
     <title lang="da">Mor Muh vender hjem</title>
     <desc lang="da">'Mor Muh vender hjem'. På landet hos de to gode venner, Mor Muh og Kragen, går livet sin glade gang. En dag dukker storken pludselig op på gården og begynder at bygge rede. Storken fortæller de to venner om sine rejser og nu vil Mor Muh også se verden. Kragen prøver at overbevise Mor Muh om at blive hjemme og opføre sig som de andre normale køer – men det bliver ikke helt, som han havde forestillet sig det. Instruktører: Christian Ryltenius, Tomas Tivemark. Medvirkende: Johan Ulveson, Rachel Mohlin, Tiffany Kronlöf. Tilladt for: A.</desc>
@@ -65465,7 +65477,7 @@
     <icon src="https://image.tmdb.org/t/p/w1280/6S6kSfxVtukvH5oR5HuiWAWSq9U.jpg" /></programme>
   <programme start="20261221043000 +0000" stop="20261221043500 +0000" channel="drramasjang.dk">
     <title lang="da">Hunden Ib III</title>
-    <desc lang="da">Sæson: 3. Episode: 17. 'Ib hjælper den gamle skibstømrer'. Ib går og samler skrald ved vandet, da han møder Oda R. og den gamle skibstømrer Humphrey. Medvirkende: Peter Nordahl. Tilladt for: A.</desc>
+    <desc lang="da">Sæson: 3. Episode: 17. 'Skubber til en kejserpingvin'. Ib går og samler skrald ved vandet, da han møder Oda R. og den gamle skibstømrer Humphrey. Medvirkende: Peter Nordahl. Tilladt for: A.</desc>
     <credits>
       <actor>Peter Nordahl</actor>
     </credits>
@@ -68600,82 +68612,6 @@
 <programme start="20261222080000 +0000" stop="20261222083000 +0000" channel="skynewsinternationalgbendk.dk"><title>Mornings</title><desc>All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc></programme>
 <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="skynewsinternationalgbendk.dk"><title>Mornings</title><desc>All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc></programme>
 <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="skynewsinternationalgbendk.dk"><title>Mornings</title><desc>All the big stories of the morning plus news making interviews, analysis and eyewitness reports from around the world.</desc></programme>
-<programme start="20261220050000 +0000" stop="20261220063000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220063000 +0000" stop="20261220064000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026Regionale nyheder Tilladt for: A.</desc></programme>
-<programme start="20261220064000 +0000" stop="20261220073000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220073000 +0000" stop="20261220075000 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>S2026MRF VEST 4 blev kørt i Ringkøbing og har mørkekørsel som en del af løbet. Tilladt for: A.</desc></programme>
-<programme start="20261220075000 +0000" stop="20261220083000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220083000 +0000" stop="20261220084000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026Regionale nyheder Tilladt for: A.</desc></programme>
-<programme start="20261220084000 +0000" stop="20261220093000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220093000 +0000" stop="20261220094000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026Regionale nyheder Tilladt for: A.</desc></programme>
-<programme start="20261220094000 +0000" stop="20261220103000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220103000 +0000" stop="20261220104000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026Regionale nyheder Tilladt for: A.</desc></programme>
-<programme start="20261220104000 +0000" stop="20261220163500 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261220163500 +0000" stop="20261220165500 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>S2026MRF Finalen blev kørt på Skive International Racetrack. Tilladt for: A.</desc></programme>
-<programme start="20261220165500 +0000" stop="20261220170500 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261220170500 +0000" stop="20261220173500 +0000" channel="tv2kosmopoldk.dk"><title>Nyhederne for præcis 30 år siden</title><desc>S2026Hvad skete der i hovedstadsområdet for 30 år siden? Vi har været i arkivet og fundet den nyhedsudsendelse frem, som blev vist på denne dag for præcis 30 år siden. Tilladt for: A.</desc></programme>
-<programme start="20261220173500 +0000" stop="20261220175000 +0000" channel="tv2kosmopoldk.dk"><title>Kosmopol forklarer</title><desc>Under den kolde krig frygtede man en atomkrig. Derfor byggede den danske stat i al hemmelighed en atombunker i et skovområde i Nordsjælland, hvor landets ledelse kunne flytte ind i tilfælde af atomkrig. Tilladt for: A.</desc></programme>
-<programme start="20261220175000 +0000" stop="20261220175500 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc></programme>
-<programme start="20261220175500 +0000" stop="20261220180500 +0000" channel="tv2kosmopoldk.dk"><title>OPLEV</title><desc>Det nye vandkulturhus er åbnet, der er kage med et glas mælk i Valby, og Papirøen er fuld af gratis kunstoplevelser Tilladt for: A.</desc></programme>
-<programme start="20261220180500 +0000" stop="20261220181500 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261220181500 +0000" stop="20261220182000 +0000" channel="tv2kosmopoldk.dk"><title>Vokseværk</title><desc>Vikingeskibsmuseet i Roskilde står foran en omfattende transformation. Tilladt for: A.</desc></programme>
-<programme start="20261220182000 +0000" stop="20261220182500 +0000" channel="tv2kosmopoldk.dk"><title>Vores klima</title><desc>S2 E4Titusindvis af pakker sendes hver eneste dag retur til butikkerne, fordi kunderne fortryder deres køb på nettet. Det belaster klimaet, og mange af forsendelserne er unødvendige og burde kunne undgås. Tilladt for: A.</desc></programme>
-<programme start="20261220182500 +0000" stop="20261220183000 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Muleposer, magneter og badeænder til turisterne fylder stadigt mere på gågaderne i vores hovedstad. Souvenirbutikker skyder op overalt, men hvad gør det ved byen og ved os, der bor her? Tilladt for: A.</desc></programme>
-<programme start="20261220183000 +0000" stop="20261220184000 +0000" channel="tv2kosmopoldk.dk"><title>Kosmopol afdækker</title><desc>En ung mand fra Hellerup er sigtet for en forbrydelse, han under ingen omstændigheder kan have begået. Både hans far og flere andre kan bevidne, at han var til stede ved en fødselsdag, netop da forbrydelsen fandt sted. Tilladt for: A.</desc></programme>
-<programme start="20261220184000 +0000" stop="20261220190000 +0000" channel="tv2kosmopoldk.dk"><title>Københavns nye Vandkulturhus</title><desc>Byggeriet har stået på i årevis, og nu er København endelig klar til at byde velkommen til den spektakulære svømmehal på Papirøen. Se byggeriets tilblivelse fra første spadestik tilbage i 2021. Tilladt for: A.</desc></programme>
-<programme start="20261220190000 +0000" stop="20261220191000 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261220191000 +0000" stop="20261220193500 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>S2026MRF Finalen blev kørt på Skive International Racetrack. Tilladt for: A.</desc></programme>
-<programme start="20261220193500 +0000" stop="20261220195000 +0000" channel="tv2kosmopoldk.dk"><title>Førstehjælp i skudsikker vest</title><desc>E1Terrorangreb i udlandet inspirerer til en helt ny specialenhed. Thomas bliver kaldt ud til sit livs største mission. Tilladt for: A.</desc></programme>
-<programme start="20261220195000 +0000" stop="20261220200500 +0000" channel="tv2kosmopoldk.dk"><title>OPLEV</title><desc>Det nye vandkulturhus er åbnet, der er kage med et glas mælk i Valby, og Papirøen er fuld af gratis kunstoplevelser Tilladt for: A.</desc></programme>
-<programme start="20261220200500 +0000" stop="20261220202000 +0000" channel="tv2kosmopoldk.dk"><title>De unge arkitekter</title><desc>Vores byer vokser med voldsom fart. Men helt inde i de overbefolkede bymidter gemmer der sig masser af muligheder for at indrette helt nye lejligheder med både central beliggenhed og smuk udsigt. Tilladt for: A.</desc></programme>
-<programme start="20261220202000 +0000" stop="20261220205000 +0000" channel="tv2kosmopoldk.dk"><title>Kosmopol forklarer</title><desc>I syv år levede Camilla Johnson som en slags Guds soldat i frikirken Faderhuset. Dengang blev hun genfødt som Ruth Evensens åndelige datter, men nu anklager hun Faderhuset for overgreb og vold. Tilladt for: A.</desc></programme>
-<programme start="20261220205000 +0000" stop="20261220205500 +0000" channel="tv2kosmopoldk.dk"><title>Mihi kom på besøg</title><desc>Anna overraskede sin familie, da hun inviterede en helt fremmed person på middag. Tilladt for: A.</desc></programme>
-<programme start="20261220205500 +0000" stop="20261220210000 +0000" channel="tv2kosmopoldk.dk"><title>Mads sover dårligt</title><desc>Journalist Mads Steffensen har et problem, og han er langt fra den eneste. Han sover dårligt. Tilladt for: A.</desc></programme>
-<programme start="20261220210000 +0000" stop="20261220210500 +0000" channel="tv2kosmopoldk.dk"><title>Therese lever kun ti år mere</title><desc>Therese Lyng fik kræft som 2-årig. Senere kom kræften igen, og hun fik at vide, at hun ikke måtte blive gravid. Tilladt for: A.</desc></programme>
-<programme start="20261220210500 +0000" stop="20261220211000 +0000" channel="tv2kosmopoldk.dk"><title>Victoria var skærmafhængig</title><desc>Når jeg legede med min datter, ville jeg egentlig hellere sidde med min telefon. Sådan siger Victoria Lundager om sin afhængighed af telefonen. Jeg var i gang med at misse mit barns barndom. Tilladt for: A.</desc></programme>
-<programme start="20261220211000 +0000" stop="20261220212000 +0000" channel="tv2kosmopoldk.dk"><title>OPLEV</title><desc>Det nye vandkulturhus er åbnet, der er kage med et glas mælk i Valby, og Papirøen er fuld af gratis kunstoplevelser Tilladt for: A.</desc></programme>
-<programme start="20261220212000 +0000" stop="20261220214500 +0000" channel="tv2kosmopoldk.dk"><title>Nyhederne for præcis 30 år siden</title><desc>S2026Hvad skete der i hovedstadsområdet for 30 år siden? Vi har været i arkivet og fundet den nyhedsudsendelse frem, som blev vist på denne dag for præcis 30 år siden. Tilladt for: A.</desc></programme>
-<programme start="20261220214500 +0000" stop="20261221050000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221050000 +0000" stop="20261221065000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221065000 +0000" stop="20261221073000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221073000 +0000" stop="20261221075000 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>MRF Finalen blev kørt på Skive International Racetrack. Tilladt for: A.</desc></programme>
-<programme start="20261221075000 +0000" stop="20261221085000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221085000 +0000" stop="20261221095000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221095000 +0000" stop="20261221105000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221105000 +0000" stop="20261221170500 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261221170500 +0000" stop="20261221171500 +0000" channel="tv2kosmopoldk.dk"><title>Klædt på</title><desc>Frit lejde-aktionen i november 2024 skulle forhindre, at våben endte i hænderne på banderne, men en ekspert vurderer, at aktionen ikke får den tiltænkte effekt. Vi har fulgt aktionen for at se, hvilke våben der blev indleveret. Tilladt for: 11+ Tilladt for: A.</desc></programme>
-<programme start="20261221171500 +0000" stop="20261221172000 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc></programme>
-<programme start="20261221172000 +0000" stop="20261221173000 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261221173000 +0000" stop="20261221173500 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 18:30</title><desc>S2026Kort nyhedsoversigt fra hovedstadsregionen. Tilladt for: A.</desc></programme>
-<programme start="20261221173500 +0000" stop="20261221174200 +0000" channel="tv2kosmopoldk.dk"><title>Kosmopol forklarer</title><desc>Hver dag er der hundredevis af fly, der letter og lander i Københavns Lufthavn. I SAS' hangarer sørger flymekanikerne for, at du ikke skal være bange for at flyve. Tilladt for: A.</desc></programme>
-<programme start="20261221174200 +0000" stop="20261221175000 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc></programme>
-<programme start="20261221175000 +0000" stop="20261221180000 +0000" channel="tv2kosmopoldk.dk"><title>OPLEV</title><desc>Programmet OPLEV giver dig nye idéer, så du aldrig mere skal kede dig, når du har fri. Vi ser på alt det, du kan gøre, prøve, smage eller kigge på, f.eks. premierefilm, nye udstillinger, mad og musik. Tilladt for: A.</desc></programme>
-<programme start="20261221180000 +0000" stop="20261221180200 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 18:30</title><desc>S2026Kort nyhedsoversigt fra hovedstadsregionen. Tilladt for: A.</desc></programme>
-<programme start="20261221180200 +0000" stop="20261221182000 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261221182000 +0000" stop="20261221182500 +0000" channel="tv2kosmopoldk.dk"><title>Vores klima</title><desc>S2 E5Hvis vi reparerer ting i stedet for at smide ud og købe nyt, så kan vi redde klimaet for en belastning, som svarer til Helsingørs samlede klimabelastning et helt år. Tilladt for: A.</desc></programme>
-<programme start="20261221182500 +0000" stop="20261221183000 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Arresø er grøn af alger efter årtiers forurening. Men nu har et nyt samarbejde fået penge til at tage de første skridt mod en genopretning. Tilladt for: A.</desc></programme>
-<programme start="20261221183000 +0000" stop="20261221185400 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc></programme>
-<programme start="20261221185400 +0000" stop="20261221185800 +0000" channel="tv2kosmopoldk.dk"><title>Therese lever kun ti år mere</title><desc>Therese Lyng fik kræft som 2-årig. Senere kom kræften igen, og hun fik at vide, at hun ikke måtte blive gravid. Tilladt for: A.</desc></programme>
-<programme start="20261221185800 +0000" stop="20261221190000 +0000" channel="tv2kosmopoldk.dk"><title>Victoria var skærmafhængig</title><desc>Når jeg legede med min datter, ville jeg egentlig hellere sidde med min telefon. Sådan siger Victoria Lundager om sin afhængighed af telefonen. Jeg var i gang med at misse mit barns barndom. Tilladt for: A.</desc></programme>
-<programme start="20261221190000 +0000" stop="20261221190300 +0000" channel="tv2kosmopoldk.dk"><title>Mihi kom på besøg</title><desc>Anna overraskede sin familie, da hun inviterede en helt fremmed person på middag. Tilladt for: A.</desc></programme>
-<programme start="20261221190300 +0000" stop="20261221190500 +0000" channel="tv2kosmopoldk.dk"><title>Charlie kan høre</title><desc>Charlie stod til et liv som helt døv. Nu har han hørt sine forældres stemme for første gang. Tilladt for: A.</desc></programme>
-<programme start="20261221190500 +0000" stop="20261221192500 +0000" channel="tv2kosmopoldk.dk"><title>Københavneriet</title><desc>Vodcast med aktuel gæst i studiet. Vært: Mads Ganderup. Tilladt for: A.</desc></programme>
-<programme start="20261221192500 +0000" stop="20261221195200 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc></programme>
-<programme start="20261221195200 +0000" stop="20261221195500 +0000" channel="tv2kosmopoldk.dk"><title>Spørg os</title><desc>Flere steder langs motorvejen er støjskærme placeret på strækninger uden beboelse. Men hvem er de så til gavn for? Tilladt for: A.</desc></programme>
-<programme start="20261221195500 +0000" stop="20261221200500 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261221200500 +0000" stop="20261221201500 +0000" channel="tv2kosmopoldk.dk"><title>OPLEV</title><desc>Programmet OPLEV giver dig nye idéer, så du aldrig mere skal kede dig, når du har fri. Vi ser på alt det, du kan gøre, prøve, smage eller kigge på, f.eks. premierefilm, nye udstillinger, mad og musik. Tilladt for: A.</desc></programme>
-<programme start="20261221201500 +0000" stop="20261221202500 +0000" channel="tv2kosmopoldk.dk"><title>Kosmopol afdækker</title><desc>En ung mand fra Hellerup er sigtet for en forbrydelse, han under ingen omstændigheder kan have begået. Både hans far og flere andre kan bevidne, at han var til stede ved en fødselsdag, netop da forbrydelsen fandt sted. Tilladt for: A.</desc></programme>
-<programme start="20261221202500 +0000" stop="20261221204500 +0000" channel="tv2kosmopoldk.dk"><title>Københavns nye Vandkulturhus</title><desc>Byggeriet har stået på i årevis, og nu er København endelig klar til at byde velkommen til den spektakulære svømmehal på Papirøen. Se byggeriets tilblivelse fra første spadestik tilbage i 2021. Tilladt for: A.</desc></programme>
-<programme start="20261221204500 +0000" stop="20261221211000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc></programme>
-<programme start="20261221211000 +0000" stop="20261221212000 +0000" channel="tv2kosmopoldk.dk"><title>Koncentrat</title><desc>Hvad skete der i sidste uge i hovedstadsregionen? Bliv opdateret på nogle at de vigtigste nyhedshistorer i vores magasin "Koncentrat". Tilladt for: A.</desc></programme>
-<programme start="20261221212000 +0000" stop="20261222050000 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>MRF Finalen blev kørt på Skive International Racetrack. Tilladt for: A.</desc></programme>
-<programme start="20261222050000 +0000" stop="20261222063000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261222063000 +0000" stop="20261222065000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc></programme>
-<programme start="20261222065000 +0000" stop="20261222073000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261222073000 +0000" stop="20261222075000 +0000" channel="tv2kosmopoldk.dk"><title>Søndagsræs 2026</title><desc>S2026MRF Finalen blev kørt på Skive International Racetrack. Tilladt for: A.</desc></programme>
-<programme start="20261222075000 +0000" stop="20261222083000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
-<programme start="20261222083000 +0000" stop="20261222085000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder 19:30</title><desc>S2026TV 2 Kosmopol sender nyheder, reportager og interviews fra hele regionen. Tilladt for: A.</desc></programme>
-<programme start="20261222085000 +0000" stop="20261222093000 +0000" channel="tv2kosmopoldk.dk"><title>Nyheder fra tv2kosmopol.dk</title><desc>S2026Nyheder fra tv2kosmopol.dk Tilladt for: A.</desc></programme>
 <programme start="20261219221500 +0000" stop="20261220005500 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Once Upon a Time... in Hollywood</title><desc>Quentin Tarantinos niende film er en stjernespækket historie fra det glitrende Los Angeles. Det er 1969, og underholdningsbranchen er under forvandling. Tv-stjernen Rick Dalton og hans stuntman Cliff Booth forsøger at gøre comeback i et Hollywood, de ikke kan genkende. I mylderet møder de en række farverige personer, bl.a. en gruppe hippier, der bor på en ranch uden for byen.</desc></programme>
 <programme start="20261220005500 +0000" stop="20261220023000 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Kalabaliken i Bender</title><desc>Året er 1713 og Karl XII sidder som konge uden for den lille tyrkiske by Bender. Han nægter at give op, og storvisiren gør alt for at slippe af med ham.</desc></programme>
 <programme start="20261220023000 +0000" stop="20261220040500 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Kim Novak badede aldrig i Genesarets sø</title><desc>Fjortenårige Erik tilbringer en sommer i begyndelsen af 60'erne ved sommerferiestedet Genesaret. Her opholder den smukke Kim Novak, som i virkeligheden hedder Ewa og er Eriks lærerinde, sig også. Mens sommeren skrider frem, bliver de mærke skyer i horisonten tydeligere og tydeligere.</desc></programme>
@@ -68720,34 +68656,4 @@
 <programme start="20261222060000 +0000" stop="20261222072500 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Bäst i Sverige</title><desc>11-årige Marcello bor sammen med sin mor og far i en forstad til Göteborg. Han bliver mobbet, er højdeskræk og dårlig til fodbold. Han drømmer om at være den bedste til noget. En dag begynder en ny pige, Fatima, i hans klasse. Mødet med hende bliver et vendepunkt, der giver Marcello mod til at stå på egne ben. Denne charmerende familiefilm om at turde være sig selv er instrueret af Ulf Malmros, manden bag film som Det bedste sommer, Slanke Susie og Bryllupsfotografen. Peter Birro, der bl.a. har skrevet Det nye land og Hammarkullen, står bag filmens manuskript.</desc></programme>
 <programme start="20261222072500 +0000" stop="20261222085000 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Rosa: The Movie</title><desc>Det startede som en tegneserie i Kamratposten, blev en populær tv-serie og til sidst spillefilm. 14-årige Rosa er popstjerne - i hvert fald i fantasien. I virkeligheden kæmper hun med kærlighedsproblemer, da et-årsdagen med kæresten ikke går som planlagt. Hun får nok af det hele og tager på sommerlejr, men det løser ingen problemer - tværtimod.</desc></programme>
 <programme start="20261222085000 +0000" stop="20261222101000 +0000" channel="tv4hitsdenmarkdkdadk.dk"><title>Klara</title><desc>Klara er lige flyttet til en ny by hvor hun har svært ved at få venner. Pigerne i klassen er vilde med heste og før Klara ved af det, har hun løjet om sine rideevner og er tilmeldt en konkurrence som hun slet ikke er god nok til. Men da hun møder drengen, Jonte, øjner hun alligevel en chance. Familiefilm instrueret af Alexander Moberg (tv-serien “Anna Holt”), med Rebecca Plymholt, Joel Lutzow fra den svenske tv-serie ”Dubbelliv”, Kjell Bergqvist (”Kommissær Speck”) og Regina Lund (”Rederiet”) i hovedrollerne.</desc></programme>
-<programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="viasatfamilydk.dk"><title>Mr. Beans Ferie</title><desc>Mr. Bean vinder en tur til Frankrig i den lokale kirkelodtrækning. Han vinder også et videokamera, og det skaber selvfølgelig masser af problemer og forviklinger.</desc></programme>
-<programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="viasatfamilydk.dk"><title>Søvnløs i Seattle</title><desc>To af Hollywoods største stjerner, Tom Hanks og Meg Ryan, spiller sammen i denne vidunderlige, oscar-nominerede, romantiske komedie. Juleaften hører Annie i radioen den 8-årige Jonah ringe ind og ønske sig en ny kone til sin far. Snart bliver hans far, Sam, også lokket til røret. Annie bliver helt fortryllet og indser, at hun bliver nødt til at møde Sam.</desc><icon src="https://image.tmdb.org/t/p/w1280/9yHqr0q4kM5TnT6HatJ8vA4R0VK.jpg" /></programme>
-<programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="viasatfamilydk.dk"><title>En ny dag truer</title><desc>Sammen med en urokkeligt munter producent og en opblæst kameramand sendes meteorologen Phil Connors til Punxsutawney i Pennsylvania for at dække fejringen af forårets ankomst. Men på vej dertil bliver Phil fanget i en stor snestorm og strander i en lille by. Da Phil vågner næste morgen, opdager han, at han oplever gårsdagen igen og igen... og igen.</desc></programme>
-<programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="viasatfamilydk.dk"><title>Sur-Sur Fisken</title><desc>Da en katastrofe rammer, må den piggede enspænder Mr. Fish og hans hyperaktive sødragepartner Pip tage på en undervandsmission for at finde en mytisk fisk, der kan opfylde deres ønske og redde deres hjem. Baseret på den bedst sælgende børnebog er det et kapløb mod tiden, hvor disse skæve undervandsvenner bruger styrke, venskab og visdom for at redde det, de elsker mest.</desc><icon src="https://image.tmdb.org/t/p/w1280/5hMrhynjVPECNFcEchhlcdAqsuO.jpg" /></programme>
-<programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="viasatfamilydk.dk"><title>Bamse og verdens mindste eventyr</title><desc>Bamsemaja er på skovtur med sin familie, men ingen lader til at ville lege med hende. Da hun mutters alene drikker en tår XYZ-saft og bliver lillebitte, tager alting en drejning. Finder de andre hende, og kan man overhovedet gøre en forskel, når man er på størrelse med en myre?</desc><icon src="https://image.tmdb.org/t/p/w1280/f4aX3oL4ILjpJw2nQDkyoWX7597.jpg" /></programme>
-<programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="viasatfamilydk.dk"><title>Antz</title><desc>Livet er ikke lutter lagkage for Z, en lille arbejdermyre med nogle meget store ideer, hvis chancer for at vinde den smukke prinsesse Bala bogstaveligt talt er en til en million. Men da Z overtaler en hærmyre til at bytte plads med ham, tager hans liv en vild drejning.</desc></programme>
-<programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="viasatfamilydk.dk"><title>Svaneprinsessen: Musikkens kongerige</title><desc>Prinsesse Odette er værtinde for en musikkonkurrence for at fejre prinsesse Alises fødselsdag – vinderen vil synge ved hendes store fødselsdagsbal!</desc></programme>
-<programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="viasatfamilydk.dk"><title>Mor Muh vender hjem</title><desc>På landet hos de to gode venner, Mor Muh og Kragen, går livet sin glade gang. En dag dukker storken pludselig op på gården og begynder at bygge rede. Storken fortæller de to venner om sine rejser og nu vil Mor Muh også se verden. Kragen prøver at overbevise Mor Muh om at blive hjemme og opføre sig som de andre normale køer – men det bliver ikke helt, som han havde forestillet sig det.</desc></programme>
-<programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="viasatfamilydk.dk"><title>Grinchen: Julen er stjålet</title><desc>Så er det med at være artig! Han er grøn, han er gnaven, og han hader julen! Grinchen er et grønt, behåret væsen, som er godt og grundigt mopset og bor i en hule i et bjerg med udsigt over den lille by Hvemstrup. Alle Hvem'erne i Hvemstrup har travlt med at forberede sig på julen, men Grinchen beslutter at sætte en stopper for alt juleriet én gang for alle, så han stjæler alle gaverne og al juleudsmykningen selveste juleaften ... blot for endelig at indse, at ægte julestemning handler om meget mere end pynt og legetøj. Den hylende morsomme Jim Carrey bringer på spektakulær vis Grinchen til live i denne fortryllende realfilmskomedie, der er baseret på den vidunderligt sære og elskede bog "Dr. Seuss' How the Grinch Stole Christmas".</desc></programme>
-<programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="viasatfamilydk.dk"><title>Svaneprinsessen: Et Kongeligt Bryllup</title><desc>Prinsesse Odette og Prins Derek skal til bryllup hos prinsesse Mei og hendes elskede Chen. Men onde kræfter står på spil, bryllupsplanerne forpurres, og ægte kærlighed består gennem modgang.</desc></programme>
-<programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="viasatfamilydk.dk"><title>Stor ståhaj</title><desc>Den berygtede haj-boss Don Linos søn får et anker i hovedet og dør. Liget bliver fundet af den lille fisk Oscar, der ikke er sen til at udnytte situationen. For at indynde sig hos hajernes fjender, tager Oscar selv ære for drabet og optræder fremover som den barske lejemorder "Hajdræberen".</desc><icon src="https://image.tmdb.org/t/p/w1280/nv2zxTxwB65rSVNKxlwEQEa8s4q.jpg" /></programme>
-<programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="viasatfamilydk.dk"><title>The Greatest Showman</title><desc>Følg med på en farverig, musikalsk rejse til cirkussets begyndelse. P.T. Barnum var en amerikansk visionær, som ud af intet lykkedes at skabe et spektakulært show, som fængslede mennesker rundt om i hele verden.</desc></programme>
-<programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="viasatfamilydk.dk"><title>Last Christmas</title><desc>Fra instruktøren Paul Feig (Bridesmaids) og den Oscar ® -belønnede forfatter Emma Thompson (Bridget Jones's Baby) kommer her en romantisk komedie inspireret af George Michaels uforglemmelige musik. Emilia Clarke (Game of Thrones) spiller Kate, der arbejder som nisse i en julebutik året rundt. Kate er ramt af uheld og dårlige beslutninger, indtil hun møder den søde, mystiske Tom, der udfordrer hendes kyniske syn på verden. Det ser ud til, at intet kan holde dette umage par sammen, men nogle gange skal man følge sit hjerte... og tro på det.</desc></programme>
-<programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="viasatfamilydk.dk"><title>Dear Santa</title><desc>En ordblind dreng sender sin ønskeseddel til julemanden, men en lille stavefejl gør, at listen havner hos Satan i stedet, som dukker op for at for at skabe kaos under højtiden.</desc></programme>
-<programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="viasatfamilydk.dk"><title>Mr. Beans Ferie</title><desc>Mr. Bean vinder en tur til Frankrig i den lokale kirkelodtrækning. Han vinder også et videokamera, og det skaber selvfølgelig masser af problemer og forviklinger.</desc></programme>
-<programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="viasatfamilydk.dk"><title>Boss Baby 2 - Det bli'r i familien</title><desc>Templeton-brødrene Tim og hans babyboss-lillebror, er blevet voksne og gledet fra hinanden. Tim er en gift, hjemmegående far, og Ted er direktør i et stort selskab. Men en ny babyboss med en banebrydende tilgang og holdning til, at "alt er muligt", kommer til at føre dem sammen igen... og inspirere til en ny familievirksomhed.</desc></programme>
-<programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="viasatfamilydk.dk"><title>Mor Muh vender hjem</title><desc>På landet hos de to gode venner, Mor Muh og Kragen, går livet sin glade gang. En dag dukker storken pludselig op på gården og begynder at bygge rede. Storken fortæller de to venner om sine rejser og nu vil Mor Muh også se verden. Kragen prøver at overbevise Mor Muh om at blive hjemme og opføre sig som de andre normale køer – men det bliver ikke helt, som han havde forestillet sig det.</desc></programme>
-<programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="viasatfamilydk.dk"><title>Grinchen: Julen er stjålet</title><desc>Så er det med at være artig! Han er grøn, han er gnaven, og han hader julen! Grinchen er et grønt, behåret væsen, som er godt og grundigt mopset og bor i en hule i et bjerg med udsigt over den lille by Hvemstrup. Alle Hvem'erne i Hvemstrup har travlt med at forberede sig på julen, men Grinchen beslutter at sætte en stopper for alt juleriet én gang for alle, så han stjæler alle gaverne og al juleudsmykningen selveste juleaften ... blot for endelig at indse, at ægte julestemning handler om meget mere end pynt og legetøj. Den hylende morsomme Jim Carrey bringer på spektakulær vis Grinchen til live i denne fortryllende realfilmskomedie, der er baseret på den vidunderligt sære og elskede bog "Dr. Seuss' How the Grinch Stole Christmas".</desc></programme>
-<programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="viasatfamilydk.dk"><title>Svaneprinsessen: Et Kongeligt Bryllup</title><desc>Prinsesse Odette og Prins Derek skal til bryllup hos prinsesse Mei og hendes elskede Chen. Men onde kræfter står på spil, bryllupsplanerne forpurres, og ægte kærlighed består gennem modgang.</desc></programme>
-<programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="viasatfamilydk.dk"><title>Paw Patrol: Filmen</title><desc>Det kører for PAW Patrol … i deres første eventyr på det store lærred! Da deres rival, Humdinger, bliver borgmester for den nærliggende by, Adventure City, og begynder at lave ravage, sætter Ryder og de heroiske hvalpe alt overstyr i den mest udfordrende mission i PAW Patrols historie. Undervejs får holdet hjælp af en ny allieret, den kløgtige gravhund Liberty, og sammen kæmper PAW Patrol for at redde indbyggerne i Adventure City! Kan PAW Patrol redde byen, før det er for sent? Når alt kommer til stykket, er ingen by jo for stor, og ingen hvalp for lille!</desc><icon src="https://image.tmdb.org/t/p/w1280/6phl8ZwyBse3efJ3pJnH8u3cDDE.jpg" /></programme>
-<programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="viasatfamilydk.dk"><title>Grusomme mig 3</title><desc>Illumination er skaberne bag Grusomme Mig, Grusomme Mig 2 og Minions, som blev den mest populære animationsfilm i 2015. De er tilbage med historien om Gru, Lucy, deres bedårende døtre -- Margo, Edith og Agnes -- og de velkendte Minions i Grusomme Mig 3. Efter at være blevet fyret fra Anti-Villain League for ikke at udslette Balthazar Bratt, den seneste trussel mod menneskeheden, er Gru i en identitetskrise. Men da en fremmed dukker op for at fortælle Gru, at han har en tvillingebror -- der er desperat efter at følge i sin grusomme brors fodspor -- bliver en tidligere superskurk mindet om, hvor godt det føles at være ond.</desc><icon src="https://image.tmdb.org/t/p/w1280/7goWusJARYIWhA6axtK8RNCxvge.jpg" /></programme>
-<programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="viasatfamilydk.dk"><title>Nissen</title><desc>En eventyrfilm for hele familien. Verdens julegaver bliver lavet i alfernes verden, hvor denne historie udspiller sig. Den fortæller historien om to forældreløse søstre, der skal finde ud af, hvad de vil med deres liv.</desc></programme>
-<programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="viasatfamilydk.dk"><title>Nat på museet</title><desc>Den godhjertede, men lidt kiksede Larry har desperat brug for et job, så han kan a) undgå at blive smidt ud af sin lejlighed og b) genvinde sin søns respekt. Sidste chance er jobbet som nattevagt på Naturhistorisk museum, hvor de gamle vagter er faldet for aldersgrænsen. Men ingen fortæller Larry,at samtlige udstillede genstande på museet bliver levende, når mørket falder på.</desc><icon src="https://image.tmdb.org/t/p/w1280/1Xk3KzDDAfqTScd3VoqddtvwFxX.jpg" /></programme>
-<programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="viasatfamilydk.dk"><title>Christmas with the Campbells</title><desc>Dagen inden juleferien bliver Jesse dumpet af sin kæreste Shawn, som skal rejse bort. Men Shawns forældre overtaler Jesse til at holde jul sammen med dem – og Shawns flotte fætter… Christmas with the Campbells er en klassisk romantisk julekomedie rettet mod et voksent publikum, hvor Brittany Snow (Pitch Perfect, Crazy Ex-Girlfriend) og Justin Long (Barbarian, Han er bare ikke vild med dig) spiller hovedrollerne.</desc></programme>
-<programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="viasatfamilydk.dk"><title>E.T.</title><desc>Amerikansk adventuredrama fra 1982. (E.T. the Extra Terrestrial) Tiårige Elliot opdager et lille rumvæsen, som er blevet efterladt på Jorden ved et uheld. Elliot tager sig kærligt af væsnet, som han kalder E.T., og de to udvikler et varmt venskab. Men snart viser E.T. tegn på svækkelse, og det går op for Elliot, at E.T. ikke kan tåle at opholde sig på Jorden. Nu sætter Elliot alt ind på at få E.T. tilbage til sin hjemplanet. Men det er ikke ligefrem nogen let opgave. Medvirkende: Henry Thomas, Robert MacNaughton, Drew Barrymore m.fl. Instruktion: Steven Spielberg.</desc></programme>
-<programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="viasatfamilydk.dk"><title>The Greatest Showman</title><desc>Følg med på en farverig, musikalsk rejse til cirkussets begyndelse. P.T. Barnum var en amerikansk visionær, som ud af intet lykkedes at skabe et spektakulært show, som fængslede mennesker rundt om i hele verden.</desc></programme>
-<programme start="20261222020000 +0000" stop="20261222040000 +0000" channel="viasatfamilydk.dk"><title>Last Christmas</title><desc>Fra instruktøren Paul Feig (Bridesmaids) og den Oscar ® -belønnede forfatter Emma Thompson (Bridget Jones's Baby) kommer her en romantisk komedie inspireret af George Michaels uforglemmelige musik. Emilia Clarke (Game of Thrones) spiller Kate, der arbejder som nisse i en julebutik året rundt. Kate er ramt af uheld og dårlige beslutninger, indtil hun møder den søde, mystiske Tom, der udfordrer hendes kyniske syn på verden. Det ser ud til, at intet kan holde dette umage par sammen, men nogle gange skal man følge sit hjerte... og tro på det.</desc></programme>
-<programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="viasatfamilydk.dk"><title>Stor ståhaj</title><desc>Den berygtede haj-boss Don Linos søn får et anker i hovedet og dør. Liget bliver fundet af den lille fisk Oscar, der ikke er sen til at udnytte situationen. For at indynde sig hos hajernes fjender, tager Oscar selv ære for drabet og optræder fremover som den barske lejemorder "Hajdræberen".</desc><icon src="https://image.tmdb.org/t/p/w1280/nv2zxTxwB65rSVNKxlwEQEa8s4q.jpg" /></programme>
-<programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="viasatfamilydk.dk"><title>Paw Patrol: Filmen</title><desc>Det kører for PAW Patrol … i deres første eventyr på det store lærred! Da deres rival, Humdinger, bliver borgmester for den nærliggende by, Adventure City, og begynder at lave ravage, sætter Ryder og de heroiske hvalpe alt overstyr i den mest udfordrende mission i PAW Patrols historie. Undervejs får holdet hjælp af en ny allieret, den kløgtige gravhund Liberty, og sammen kæmper PAW Patrol for at redde indbyggerne i Adventure City! Kan PAW Patrol redde byen, før det er for sent? Når alt kommer til stykket, er ingen by jo for stor, og ingen hvalp for lille!</desc><icon src="https://image.tmdb.org/t/p/w1280/6phl8ZwyBse3efJ3pJnH8u3cDDE.jpg" /></programme>
-<programme start="20261222080000 +0000" stop="20261222100000 +0000" channel="viasatfamilydk.dk"><title>Grusomme mig 3</title><desc>Illumination er skaberne bag Grusomme Mig, Grusomme Mig 2 og Minions, som blev den mest populære animationsfilm i 2015. De er tilbage med historien om Gru, Lucy, deres bedårende døtre -- Margo, Edith og Agnes -- og de velkendte Minions i Grusomme Mig 3. Efter at være blevet fyret fra Anti-Villain League for ikke at udslette Balthazar Bratt, den seneste trussel mod menneskeheden, er Gru i en identitetskrise. Men da en fremmed dukker op for at fortælle Gru, at han har en tvillingebror -- der er desperat efter at følge i sin grusomme brors fodspor -- bliver en tidligere superskurk mindet om, hvor godt det føles at være ond.</desc><icon src="https://image.tmdb.org/t/p/w1280/7goWusJARYIWhA6axtK8RNCxvge.jpg" /></programme>
 </tv>
