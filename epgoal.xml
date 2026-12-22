@@ -725,7 +725,7 @@
     <title lang="da">DR's store juleshow</title>
     <desc lang="da">Sæson: 2026. 'DR's Store Juleshow'. Igen i år forvandles DR Koncertsalen til et af julens musikalske højdepunkter, når de veloplagte værter Johanne Milland og Søren Torpegaard Lund traditionen tro inviterer nogle af Danmarks største og mest elskede kunstnere til en aften fyldt med sang og funklende julestemning. Et væld af landets største stjerner og nye talenter indtager Koncertsalen og sammen med DR Symfoniorkesteret sætter de scenen til et show med masser af velkendte juleklassikere, nye julehits , humor og store øjeblikke. Gå ikke glip af årets hyggeligste, mest feststemte og uimodståelige juleoplevelse. Tilladt for: A.</desc>
     <category lang="da">Show</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/yqrGEUyRheYh6bcuTQE5l43IU8g.jpg" /></programme>
   <programme start="20261223141500 +0000" stop="20261223152500 +0000" channel="dr1.dk">
     <title lang="da">Harald og Sonja</title>
     <sub-title lang="da">(3:4)</sub-title>
@@ -1119,7 +1119,7 @@
     <title lang="da">Året i Kongehuset: Vores styrke er at stå sammen</title>
     <desc lang="da">'Året i Kongehuset: Vores styrke er at stå sammen'. Verdens uro rykkede tæt på det danske kongehus, og 2026 blev et år med sammenhold i centrum - både herhjemme og på tværs af landegrænser. Også i den kongelige familie skete store forandringer. Dronning Mary vendte tilbage til sine australske rødder, prinsesse Isabella blev student, og kronprins Christian trådte frem i rampelyset. Samtidig vakte dronning Margrethes skrantende helbred bekymring. Vi ser tilbage på et år med glæder og sorger, store forandringer og stærke familiebånd. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/original/bZGponiemBi4U9VznBFnCDdMqVD.jpg" /></programme>
   <programme start="20261225110000 +0000" stop="20261225111500 +0000" channel="dr1.dk">
     <title lang="da">TVA</title>
     <desc lang="da">Sæson: 2026. Episode: 1527. '25.12.2026'. TV Avisen giver dig overblik over dagens vigtigste nyheder fra Danmark og verden omkring os. Få indblik og perspektiv på de største begivenheder og historier. Tilladt for: A.</desc>
@@ -1325,7 +1325,7 @@
     <title lang="da">Vilde hoteller: USA</title>
     <desc lang="da">Sæson: 2. Episode: 4. 'USA'. Dansk reportageserie fra 2016 Trendeksperten Mads Arlien-Søborg undersøger, hvad den vilde og unikke hoteloplevelse giver os i stedet for den gammeldags hotelluksus. I dag handler hotelluksus nemlig om oplevelser, vilde og unikke oplevelser, som ikke er guldvandhaner og silkelagener, men mening og indhold. Denne gang er han taget til New York for at tilbringe en nat i et telt på toppen af et tag, med udsigt til Manhattan skyline. Tilladt for: A.</desc>
     <category lang="da">Show</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/original/4V0NVzVTijntVIq9iK7ncbLg822.jpg" /></programme>
   <programme start="20261222065000 +0000" stop="20261222070000 +0000" channel="dr2.dk">
     <title lang="da">Tænkepauser: Ro</title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Ro'. Ro er lige så vigtigt for dig som rent vand og ren luft. Men hvor finder du ro i en verden, der buldrer og brager? Tag med på en kvindes spændende rejse i roens univers. Ro er blevet en mangelvare, som vi kan købe os til i den moderne verden. Ro er en tilstand, du kan opsøge, og som du kan bede om at få... Roen ligger ikke kun i stilheden - men kan også ligge i en lyd eller en bevægelse, og den hænger sammen med handlinger og rutiner. En film af Rikke Louise Schjødt efter en bog af Iben Have. Tilladt for: A.</desc>
@@ -40901,7 +40901,7 @@
     <title lang="da">Gladiatorer</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Vandhullet'. Tørtiden strammer sit greb om et lille vandhul på det sydlige Afrikas store savanne; her bringes en gruppe gladiatorer - store og små - i farlig nærhed af hinanden. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/aw0ITr5c09dZS9j6oxzBDxD9a6l.jpg" /></programme>
   <programme start="20261225165000 +0000" stop="20261225175500 +0000" channel="viasatnature.dk">
     <title lang="da">Gladiatorer</title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Naturkyst'. Australien er et land, der siden dinosaurens tid har sejlet i sin egen sø. Millioner af års isolation har gjort, at landets dyr har udviklet sig til nogen af jordens mest imponerende gladiatorer. Instruktør: Jeremy Turner. Medvirkende: David Keys, Massimo Carnevali, James Fowler, Ben Jones. Tilladt for: A.</desc>
@@ -40919,7 +40919,7 @@
       <actor>Jonathan Silvestri</actor>
     </credits>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/aw0ITr5c09dZS9j6oxzBDxD9a6l.jpg" /></programme>
   <programme start="20261225175500 +0000" stop="20261225190000 +0000" channel="viasatnature.dk">
     <title lang="da">Gladiatorer</title>
     <desc lang="da">Sæson: 1. Episode: 3. 'Jungleflod'. En tæt og levende jungle er dominerende hen over det tropiske Amerika. Her forsøger en gruppe unge gladiatorer - heriblandt giftpilefrøer, jaguarer og vaskebjørne at finde deres plads i hierarkiet. Medvirkende: Quang Luong, Matt Morsia, Jamie Christian Johal, Ella-Mae Rayner. Tilladt for: A.</desc>
@@ -40934,7 +40934,7 @@
       <actor>Montell Douglas</actor>
     </credits>
     <category lang="da">Show</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/aw0ITr5c09dZS9j6oxzBDxD9a6l.jpg" /></programme>
   <programme start="20261225190000 +0000" stop="20261225200500 +0000" channel="viasatnature.dk">
     <title lang="da">Nilen: Floden over alle floder</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Månebjergene'. Nilen passerer de fabelagtige Rwenzori-bjerge, hvor den ene tinde strækker sig 5.000 meter over havets overflade. Under gletsjeren er en eventyrlig skov dækket af kæmpelobelier og asters. Tilladt for: A.</desc>
@@ -60690,7 +60690,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/pCwvFxSUXJMc8eBOqCBwOOeQ3Cg.jpg" /></programme>
   <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="viasataction.dk">
     <title lang="da">Alpha</title>
     <desc lang="da">'Alpha'. En ung mand separeres fra sin klan efter en bøffeljagt. I sin kamp for at vende tilbage møder han en frygtet fjende der langsomt udvikler sig til at blive hans nærmeste allierede. Instruktør: Albert Hughes. Medvirkende: Kodi Smit-McPhee, Jóhannes Haukur Jóhannesson, Marcin Kowalczyk, Jens Hultén. Tilladt for: 11.</desc>
@@ -60876,7 +60876,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/pCwvFxSUXJMc8eBOqCBwOOeQ3Cg.jpg" /></programme>
   <programme start="20261225105000 +0000" stop="20261225123000 +0000" channel="viasataction.dk">
     <title lang="da">Collide</title>
     <desc lang="da">'Collide'. Casey er en ung amerikansk rygsækturist i Tyskland, der er blevet forelsket i landsmanden Juliette, som er på rejse gennem Europa. Da hun får konstateret en dødelig sygdom, beslutter Casey at stjæle fra den tyske gangster Hagen for at kunne betale for den lægebehandling, der kan redde Juliettes liv. Men Caseys kup går ikke efter planen, og Hagen fanger ham. Mod alle odds lykkes det ham at undslippe Hagens mænd, stjæle en af Hagens biler og flygte ud på autobahnen. Mens han bliver forfulgt gennem Tyskland, kører han i fuld fart for at redde sit eget liv og nå frem til Juliette inden Hagens mænd. Instruktør: Eran Creevy. Medvirkende: Nicholas Hoult, Felicity Jones, Anthony Hopkins, Ben Kingsley. Tilladt for: 11.</desc>
@@ -66912,7 +66912,7 @@
     <title lang="da">Tegnetrix: Nuttet julegris</title>
     <desc lang="da">Sæson: 1. Episode: 38. 'Nuttet julegris'. Lær hvordan du nemt kan tegne en meganuttet julegris ved hjælp af fem bogstaver. Tilladt for: A.</desc>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/original/bvxIYKdXndIueoVebTtoFsCHT6L.jpg" /></programme>
   <programme start="20261223164500 +0000" stop="20261223165500 +0000" channel="drramasjang.dk">
     <title lang="da">Karlas Fantalastiske Klasse - Zombierne</title>
     <desc lang="da">Sæson: 1. Episode: 38. 'Zombierne'. Karla, Ole og Riste bliver jagtet gennem den øde by af zombier og skal nå at finde en kur, hvis de skal overleve. Tilladt for: A.</desc>
@@ -68084,7 +68084,7 @@
       <actor>Signe Aarsland</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/original/pfchS1GMhXe6cUyFRYKXsoIfZoP.jpg" /></programme>
   <programme start="20261225161000 +0000" stop="20261225162000 +0000" channel="drramasjang.dk">
     <title lang="da">Bablo - Slikpolitiet</title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Slikpolitiet'. Tue skal hente balloner til en fødselsdag. Derfor får Bo, Sally og Malini en vigtig opgave: De skal passe på slikket. Hvis alt er der, når Tue kommer tilbage, får de 100 kroner hver. Men Bo og Sally synes, det er meget svært ikke at smage. Medvirkende: Era Hoxha, Ailo Johannes Winther, Shamira Karunakaran, Johanne Kurverud Storløkken. Tilladt for: A.</desc>
@@ -68101,7 +68101,7 @@
       <actor>Signe Aarsland</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/original/pfchS1GMhXe6cUyFRYKXsoIfZoP.jpg" /></programme>
   <programme start="20261225162000 +0000" stop="20261225163000 +0000" channel="drramasjang.dk">
     <title lang="da">Mini-Agenterne</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Sangerinde har fået saboteret stemmen'. Sangerinden Melody Pop skal optræde til en udsolgt koncert, men har pludseligt og uforklarligt mistet stemmen. Samtidig har nogle efterladt et brev til hende. Det er tid til, at Mini-Agenterne rykker ud! Medvirkende: Alexandra Goncalvez Alm, Hunden Ninjo, Elise Törnqvist, David Francett. Tilladt for: A.</desc>
