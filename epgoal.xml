@@ -1106,7 +1106,7 @@
       <actor>Olga Merediz</actor>
     </credits>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/e3KJ69ZIizcP7rie4LpnHjtxzNB.jpg" /></programme>
   <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="dr1.dk">
     <title lang="da">De Næste</title>
     <sub-title lang="da">(4:4) Jada</sub-title>
@@ -1180,7 +1180,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/kGFGUOvhL1tW573oa74zNXM2LiM.jpg" /></programme>
   <programme start="20261228013500 +0000" stop="20261228030500 +0000" channel="dr1.dk">
     <title lang="da">Kriminalkommissær Barnaby</title>
     <sub-title lang="da">(121)</sub-title>
@@ -2101,7 +2101,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/3EjFPOkPZVkN3CqetoDnA16AokD.jpg" /></programme>
   <programme start="20261227171500 +0000" stop="20261227180500 +0000" channel="dr2.dk">
     <title lang="da">Babylon Berlin</title>
     <sub-title lang="da">5 (5:8)</sub-title>
@@ -2968,7 +2968,7 @@
       <actor>Henning Palner</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/pE1pbczImdc4ZQBUBkr1HJdMoez.jpg" /></programme>
   <programme start="20261227132500 +0000" stop="20261227151000 +0000" channel="tv2.dk">
     <title lang="da">Flådens friske fyre</title>
     <desc lang="da">'Flådens friske fyre'. De tre fiskere Valdemar, Knud og Svend (Dirch Passer, Ove Sprogøe og Paul Hagen) betaler stadig afdrag på deres nye kutter, da de modtager en indkaldelsesordre fra søværnet. Nu er gode råd dyre, for hvordan skal de så få betalt lånet, inden terminen forfalder? Sammen med Knuds søster Hanne (Ghita Nørby) finder de opfindsomme gutter på en løsning, der også levner dem tid til at drive gæk med deres overordnede på den gode korvet Triton. Instruktør: Finn Henriksen. Medvirkende: Dirch Passer, Ove Sprogøe, Paul Hagen, Ghita Nørby. Tilladt for: A.</desc>
@@ -3034,7 +3034,7 @@
     <title lang="da">Jo færre jo bedre - julespecial</title>
     <desc lang="da">Sæson: 10. Episode: 16. 'Julebal, julemænd og julemad'. Kom med til julebal i quizland, når tre juleglade par quizzer i julemænd, julemad og julepynt. Deltagerne er Esben Dalgaard, Albert Harson, Julia Sofia Aastrup, Mark Abildhauge, Thomas Evers Poulsen og Sæþór Kristínsson. Tilladt for: A.</desc>
     <category lang="da">Show</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/1Kb3ipsjPUYfUMZ6kZtDFDSjTlH.jpg" /></programme>
   <programme start="20261227200000 +0000" stop="20261227221500 +0000" channel="tv2.dk">
     <title lang="da">Midt om natten</title>
     <desc lang="da">'Midt om natten'. Barndomsvennerne Benny (Kim Larsen) og Arnold (Erik Clausen) er begge arbejdsløse, og sammen med en flok unge bz'ere forsøger de at skaber deres eget fristed og minisamfund, 'Havaje', i Sydhavnen. De lever af måneskinsarbejde, naive drømme og troen på et bedre samfund. De forelsker sig uheldigvis i den samme pige, Susan Himmelblå (Birgitte Raaberg), og det sætter deres venskab på en alvorlig prøve. Bedre bliver det ikke, da deres drømmesamfund bliver angrebet først af en borgerlig politiker med medierne i ryggen og senere af en bande rockere. Men Benny og Arnold er ukuelige og har tænkt sig at kæmpe for alt, hvad de har kært - så de tager kampen op mod overmagten. Instruktør: Erik Balling. Medvirkende: Kim Larsen, Erik Clausen, Birgitte Raaberg, Holger Boland. Tilladt for: 11.</desc>
@@ -3055,7 +3055,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/2ydBRCjc8hW6KVi7ZJvXwHtIx8t.jpg" /></programme>
   <programme start="20261227221500 +0000" stop="20261228000500 +0000" channel="tv2.dk">
     <title lang="da">Frækkere end politiet tillader III</title>
     <desc lang="da">'Frækkere end politiet tillader III'. Under en aktion i Detroit bliver den rapkæftede betjent Axel Foleys (Eddie Murphy) chef skudt ned og dræbt af to morderiske biltyve. Axel kommer dog hurtigt på sporet af gerningsmændene - og sporet fører ham tilbage til Beverly Hills. Her slår han igen pjalterne sammen med den lokale strømer Billy (Judge Reinhold), og deres efterforskning fører til en kæmpestor forlystelsespark, hvor skurkene holder til. En vild og actionfyldt jagt med livet som indsats starter nu mellem parkens forlystelser! Instruktør: John Landis. Medvirkende: Eddie Murphy, Jon Tenney, Joey Travolta, Eugene Collier. Tilladt for: 15.</desc>
@@ -24807,7 +24807,7 @@
     <title lang="da">Det vilde middelhav: Compilation</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Masters of Survival'. Middelhavet grænser op til 22 lande i Europa, Afrika og Asien. Den enorme region rummer unikke levesteder, hvor dyrene - nogle af dem endemiske for området - har udviklet sig for at kunne overleve. Hver bemærkelsesværdig tilpasning gør det muligt for disse skabninger at jage bytte, overliste rovdyr og trives i barskt terræn. På havets bund bruger en lille tangnål sin evne til at snige sig ubemærket rundt til at falde i ét med ålegræsset og undgå lurende barracudaer. Camargue-hesten i Frankrig har gennem årtusinder tilpasset sig det sumpede miljø. Hvert år krydser finhvaler Gibraltarstrædet, men de travle sejlruter sætter deres skarpe navigationsevner på prøve. Selv planterne må tilpasse sig for at klare naturens kræfter i det brandudsatte Portugal. Deres ultimative mål er at sikre, at næste generation kan fortsætte med at tilpasse sig et landskab i forandring. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/niwczIewWxEl6Ix8UWg1VXcJMVE.jpg" /></programme>
   <programme start="20261227174500 +0000" stop="20261227183000 +0000" channel="natgeowild.dk">
     <title lang="da">Portugal's Wild Wonders</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'The Land'. I den vestlige ende af Middelhavet ligger Portugal, fuld af mangfoldige økosystemer, der fremviser et imponerende udvalg af både store og små arter, hvoraf mange er endemiske for regionen. Dets sammenkoblede net giver hvert dyr en måde at overleve på i den barske natur. En ildsalamander, der kan leve op til 50 år, nyder sit første måltid efter at have tilbragt en sommer i dvale under jorden. En af de sjældneste vilde katte på planeten, den iberiske los, jager sit yndlingsbytte: kaninen. Kongeørne og ræve, kendt for at være fjender, tolererer hinanden længe nok til at dele deres bytte. Og unge spanske stenbukke øver sig til voksenalderen ved at slå deres gevir sammen i en imponerende styrkedemonstration. Tilladt for: A.</desc>
@@ -24822,7 +24822,7 @@
     <title lang="da">Det vilde middelhav: Compilation</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Masters of Survival'. Middelhavet grænser op til 22 lande i Europa, Afrika og Asien. Den enorme region rummer unikke levesteder, hvor dyrene - nogle af dem endemiske for området - har udviklet sig for at kunne overleve. Hver bemærkelsesværdig tilpasning gør det muligt for disse skabninger at jage bytte, overliste rovdyr og trives i barskt terræn. På havets bund bruger en lille tangnål sin evne til at snige sig ubemærket rundt til at falde i ét med ålegræsset og undgå lurende barracudaer. Camargue-hesten i Frankrig har gennem årtusinder tilpasset sig det sumpede miljø. Hvert år krydser finhvaler Gibraltarstrædet, men de travle sejlruter sætter deres skarpe navigationsevner på prøve. Selv planterne må tilpasse sig for at klare naturens kræfter i det brandudsatte Portugal. Deres ultimative mål er at sikre, at næste generation kan fortsætte med at tilpasse sig et landskab i forandring. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/niwczIewWxEl6Ix8UWg1VXcJMVE.jpg" /></programme>
   <programme start="20261227200000 +0000" stop="20261227204000 +0000" channel="natgeowild.dk">
     <title lang="da">Den utrolige Dr. Pol</title>
     <desc lang="da">Sæson: 19. Episode: 10. 'Ny Pol i gaden'. Dyrlægene håndterer en lang række sommerproblemer. Dr. Nicole hjælper en hund med alvorlige rifter, og dr. Pol behandler en kat, der er blevet ramt af en bil. Medvirkende: Ari Rubin. Tilladt for: A.</desc>
@@ -24851,7 +24851,7 @@
     <title lang="da">Det vilde middelhav: Compilation</title>
     <desc lang="da">Sæson: 1. Episode: 1. 'Masters of Survival'. Middelhavet grænser op til 22 lande i Europa, Afrika og Asien. Den enorme region rummer unikke levesteder, hvor dyrene - nogle af dem endemiske for området - har udviklet sig for at kunne overleve. Hver bemærkelsesværdig tilpasning gør det muligt for disse skabninger at jage bytte, overliste rovdyr og trives i barskt terræn. På havets bund bruger en lille tangnål sin evne til at snige sig ubemærket rundt til at falde i ét med ålegræsset og undgå lurende barracudaer. Camargue-hesten i Frankrig har gennem årtusinder tilpasset sig det sumpede miljø. Hvert år krydser finhvaler Gibraltarstrædet, men de travle sejlruter sætter deres skarpe navigationsevner på prøve. Selv planterne må tilpasse sig for at klare naturens kræfter i det brandudsatte Portugal. Deres ultimative mål er at sikre, at næste generation kan fortsætte med at tilpasse sig et landskab i forandring. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/niwczIewWxEl6Ix8UWg1VXcJMVE.jpg" /></programme>
   <programme start="20261227225500 +0000" stop="20261227234000 +0000" channel="natgeowild.dk">
     <title lang="da">Europe's Wild Marvels</title>
     <desc lang="da">Sæson: 1. Episode: 2. 'Mountains'. Europas bjergkæder tårner sig op over kystbyer og skærer sig vej gennem de mest fjerntliggende egne, og de er lige så betagende, som de er farlige. Her i højderne er der en uendelig søgen efter føde. Kongeørne scanner Alperne på jagt efter bytte, hjorte kæmper om græsningsrettigheder i det skotske højland og Gibraltars berberaber finpudser deres kidnapningsfærdigheder. Tilladt for: A.</desc>
@@ -66015,7 +66015,7 @@
       <actor>Mille Gori</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/fZqHcGzkBQbbed2eK00WlCM80de.jpg" /></programme>
   <programme start="20261227054000 +0000" stop="20261227055000 +0000" channel="drramasjang.dk">
     <title lang="da">Sarah og And</title>
     <sub-title lang="da">(26)</sub-title>
