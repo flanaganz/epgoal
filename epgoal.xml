@@ -8852,7 +8852,7 @@
     <rating system="DK">
       <value>11</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/bAb9z8nsBtCwAxLQkgof5QOn49U.jpg" /></programme>
   <programme start="20261227214000 +0000" stop="20261228003000 +0000" channel="kanal5.dk">
     <title lang="da">Mission: Impossible - Ghost Protocol</title>
     <desc lang="da">'Mission: Impossible - Ghost Protocol'. Ingen plan. Ingen støtte. Intet alternativ. Agent Ethan Hunt og hans elitehold må gå under jorden, da et bombeattentat mod Kreml stempler IMF som terrorister. Mens de prøver at rense deres navn, afdækker holdet et komplot, der skal udløse atomkrig. Instruktør: Brad Bird. Medvirkende: Tom Cruise, Jeremy Renner, Simon Pegg, Paula Patton. Tilladt for: 15.</desc>
@@ -26004,7 +26004,7 @@
     <title lang="da">Thomas Frank: Hjem til Premier League</title>
     <desc lang="da">'Thomas Frank: Hjem til Premier League'. Thomas Frank er tilbage i Premier League! Vi har mødt ham til en snak om fyringen i Tottenham, et liv uden fodbold, returen til Premier League og overlevelseskampen med Crystal Palace, hvor der er så meget på spil for både klubben og for Thomas selv. Tilladt for: A.</desc>
     <category lang="da">Sport</category>
-    </programme>
+    <icon src="https://raw.githubusercontent.com/flanaganz/epgoal/main/Sport/Thomas%20Frank%20Hjem%20til%20Premier%20League.jpg" /><backdrop src="https://raw.githubusercontent.com/flanaganz/epgoal/main/Sport/Thomas%20Frank%20Hjem%20til%20Premier%20League.jpg" /></programme>
   <programme start="20261226145500 +0000" stop="20261226170000 +0000" channel="tv3max.dk">
     <title lang="da">Premier League: Tottenham - Bournemouth</title>
     <desc lang="da">Sæson: 2026. Episode: 153. 'Tottenham - Bournemouth'. Der er lagt op til et intenst Premier League-opgør, når Tottenham tager imod Bournemouth på Tottenham Hotspur Stadium i 17. runde. Begge hold jagter vigtige point i kampen om sejren! Tilladt for: A.</desc>
@@ -58404,7 +58404,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/oCUznoSXHxun4IKExgmf1fIRmGP.jpg" /></programme>
   <programme start="20261224210000 +0000" stop="20261224232000 +0000" channel="viasataction.dk">
     <title lang="da">Skyfall</title>
     <desc lang="da">'Skyfall'. Daniel Craig er tilbage som James Bond, og hans loyalitet over for M, chefen for MI6 (Judi Dench), bliver sat på prøve, da hendes fortid indhenter hende. 007 skal finde og nedkæmpe truslen. Koste, hvad det koste vil. Javier Bardem og Ralph Finnes medvirker også i filmen. Instruktør: Sam Mendes. Medvirkende: Daniel Craig, Javier Bardem, Naomie Harris, Judi Dench. Tilladt for: 7.</desc>
@@ -58690,7 +58690,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/oCUznoSXHxun4IKExgmf1fIRmGP.jpg" /></programme>
   <programme start="20261226013000 +0000" stop="20261226031000 +0000" channel="viasataction.dk">
     <title lang="da">Source Code</title>
     <desc lang="da">'Source Code'. I Chicago sprænger en bombe i et tog og dræber adskillige. Ved hjælp af ny teknologi sendes ombordværende soldat Colter tilbage i tiden for at forsøge at afværge ulykken – men han har kun 8 minutter. Instruktør: Duncan Jones. Medvirkende: Jake Gyllenhaal, Michelle Monaghan, Vera Farmiga, Jeffrey Wright. Tilladt for: 11.</desc>
