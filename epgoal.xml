@@ -2895,7 +2895,7 @@
       <actor>Christian Arhoff</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/klhV3CSywoGcGj0PFN9LqTk6QOM.jpg" /></programme>
   <programme start="20261229145000 +0000" stop="20261229153500 +0000" channel="tv2.dk">
     <title lang="da">Linde på Langeland - i julehumør</title>
     <desc lang="da">Sæson: 3. Episode: 1. 'Er der mandler i?'. Projekterne i Vennely holder vinterpause, så Sofie og Joakim tager på juleeventyr i Frankrig. De indlogerer sig hos et dansk par, der har taget skridtet fuldt ud og renoveret et gammelt fransk slot. Men mens julestemningen spreder sig på slottet, breder panikken sig pludseligt i rejseselskabet. Tilladt for: A.</desc>
@@ -2940,7 +2940,7 @@
     <title lang="da">Årgang 20</title>
     <desc lang="da">Sæson: 7. Episode: 1. 'Små skridt, store spring'. På Als fylder foreningslivet, og Malthe går i familiens fodspor på gymnastikgulvet. På Djursland får Nikolaj mere tid til Solvej efter sin konkurs, mens Louie fra Fredensborg for første gang inviterer en ven til fødselsdag. På Nørrebro glæder Billie sig til at blive storebror, men en scanning viser, at der er komplikationer. Tilladt for: A.</desc>
     <category lang="da">Fakta</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/n84FLaXibycXEKhXZUBN6qzLaxL.jpg" /></programme>
   <programme start="20261229194500 +0000" stop="20261229215000 +0000" channel="tv2.dk">
     <title lang="da">Pretty Woman</title>
     <desc lang="da">'Pretty Woman'. Den stenrige Edward (Richard Gere) møder den prostituerede Vivian (Julia Roberts) på Los Angeles' gader. Han hyrer hende som selskabsdame, men snart opstår der stærke følelser. Kan kærligheden overvinde forskellen mellem deres to verdener? Se eller gense en af 1990'ernes største succesfilm med Richard Gere og den Oscar-belønnede Julia Roberts i hovedrollerne. Instruktør: Garry Marshall. Medvirkende: Richard Gere, Julia Roberts, Jason Alexander, Laura San Giacomo. Tilladt for: A.</desc>
@@ -2997,7 +2997,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/rwBTo6FmJNZ0TQbpVLDHFxPUaj3.jpg" /></programme>
   <programme start="20261230020500 +0000" stop="20261230030000 +0000" channel="tv2.dk">
     <title lang="da">Vild indretning ved verdens ende</title>
     <desc lang="da">Sæson: 2. Episode: 3. 'Designing The Hebrides'. Britisk livsstilsserie Tilladt for: A.</desc>
@@ -5282,7 +5282,7 @@
       <actor>Maria Garland</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/wehsYHfJ4Vapmf0ZEDeMJgtb4LE.jpg" /></programme>
   <programme start="20261229161000 +0000" stop="20261229175500 +0000" channel="tv2charlie.dk">
     <title lang="da">Næsbygårds arving</title>
     <desc lang="da">'Næsbygårds arving'. Den nyligt hjemvendte Martin er faldet godt til hos sin godsejer-bedstefar, der glæder sig over at have fået en arving. Det er dog ikke helt nemt at få det hele til at løbe rundt økonomisk, og da Martin bliver kidnappet af nogle skurke, som kræver en stor sum løsepenge, ser det sortere ud end nogensinde før. Instruktør: Alice O'Fredericks. Medvirkende: Asbjørn Andersen, Ole Neumann, Poul Reichhardt, Jane Thomsen. Tilladt for: A.</desc>
@@ -5328,7 +5328,7 @@
       <actor>Poul Reichhardt</actor>
     </credits>
     <category lang="da">Film</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/8JLjj7lnFwfgUX1UoSrLDtM4yYw.jpg" /></programme>
   <programme start="20261229212500 +0000" stop="20261229221500 +0000" channel="tv2charlie.dk">
     <title lang="da">Olsen-banden for altid</title>
     <sub-title lang="da">(1:2)</sub-title>
@@ -59588,7 +59588,7 @@
     <rating system="DK">
       <value>15</value>
     </rating>
-  </programme>
+  <icon src="https://image.tmdb.org/t/p/w1280/b4QBT11M1A6vQNUiRdQPQ53AeG6.jpg" /></programme>
   <programme start="20261229210000 +0000" stop="20261229225000 +0000" channel="viasataction.dk">
     <title lang="da">Erased</title>
     <desc lang="da">'Erased'. Den tidligere CIA-agent Ben Logan håber, at hans nye konsulentjob i Belgien vil give ham mere tid med hans 15-årige datter, Amy. Men da han møder på arbejde og opdager, at selskabet er lukket, hans kollegaer forsvundet, og han selv og datteren må flygte for livet, bliver det en anden slags kvalitetstid, end han havde forestillet sig! Instruktør: Philipp Stölzl. Medvirkende: Aaron Eckhart, Nick Alachiotis, Liana Liberato, Olga Kurylenko. Tilladt for: 15.</desc>
@@ -66280,7 +66280,7 @@
       <actor>Ava Lovell</actor>
     </credits>
     <category lang="da">Børn</category>
-    </programme>
+    <icon src="https://image.tmdb.org/t/p/w1280/oZjO5v0Pgghg61QoraP2cLk2KN4.jpg" /></programme>
   <programme start="20261229142600 +0000" stop="20261229143000 +0000" channel="drramasjang.dk">
     <title lang="da">Simon III</title>
     <desc lang="da">Sæson: 3. Episode: 30. 'Den lynhurtige bil'. Franske tegnefilm om den lille kanin Simon, der prøver kræfter med alt det, hverdagen byder på. Han møder verden med åbenhed, men også med sund skepsis og spirende selvstændighed. Bygget over en populær billedbogsserie af Stephanie Blake. Medvirkende: Joanna Ruiz, Alex Starke, Keith Faulkner, Tony Sanial. Tilladt for: A.</desc>
